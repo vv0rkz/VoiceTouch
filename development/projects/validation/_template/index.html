@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{Product} — {one-line problem}</title>
+  <meta name="description" content="{ICP}: {problem}. {solution hint}." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] },
+          colors: {
+            brand: { DEFAULT: '#171717', muted: '#737373' }
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Yandex.Metrika: 73 SHOULD — replace METRIKA_ID or leave empty -->
+  <!--
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(METRIKA_ID, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+  </script>
+  -->
+  <script src="utm.js" defer></script>
+</head>
+<body class="bg-neutral-50 text-brand antialiased">
+  <header class="mx-auto max-w-3xl px-6 py-8">
+    <p class="text-sm font-medium text-brand-muted">{Product}</p>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight text-balance">
+      {Headline A — from landing-brief}
+    </h1>
+    <p class="mt-4 text-lg text-brand-muted">{Subhead for ICP}</p>
+    <a href="#lead" class="mt-8 inline-block rounded-full bg-brand px-6 py-3 text-sm font-medium text-white">
+      Запросить демо
+    </a>
+  </header>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Знакомо?</h2>
+    <ul class="mt-6 space-y-4 text-brand-muted">
+      <li>• {Pain 1}</li>
+      <li>• {Pain 2}</li>
+      <li>• {Pain 3}</li>
+    </ul>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Как работает</h2>
+    <ol class="mt-6 space-y-4 list-decimal list-inside text-brand-muted">
+      <li>{Step 1}</li>
+      <li>{Step 2}</li>
+      <li>{Step 3}</li>
+    </ol>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Тариф</h2>
+    <p class="mt-4 text-3xl font-semibold">{price} ₽<span class="text-lg font-normal text-brand-muted">/мес</span></p>
+    <p class="mt-2 text-sm text-brand-muted">Ранний доступ — оплата после демо (fake door OK)</p>
+  </section>
+
+  <section id="lead" class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Оставить заявку</h2>
+    <p class="mt-2 text-sm text-brand-muted">Email + Telegram — ответим в течение 1 рабочего дня</p>
+
+    <!-- 96 MUST: Tally embed — replace TALLY_FORM_ID -->
+    <!-- Get embed from tally.so → Share → Embed -->
+    <div class="mt-8 min-h-[280px] rounded-xl border border-dashed border-neutral-300 bg-white p-8 flex items-center justify-center text-center text-sm text-brand-muted">
+      <div>
+        <p class="font-medium">Tally form embed</p>
+        <p class="mt-2">Replace with:<br><code>&lt;iframe data-tally-src="https://tally.so/r/{ID}" ...&gt;</code></p>
+        <p class="mt-4">Or use <code>script.js</code> fetch to Formspree / Next API</p>
+      </div>
+    </div>
+
+    <!-- Example Tally embed (uncomment and set ID):
+    <iframe data-tally-src="https://tally.so/r/XXXXXX" width="100%" height="400" frameborder="0" marginheight="0" marginwidth="0" title="Lead form"></iframe>
+    <script async src="https://tally.so/widgets/embed.js"></script>
+    -->
+  </section>
+
+  <footer class="mx-auto max-w-3xl px-6 py-8 border-t border-neutral-200 text-xs text-brand-muted">
+    <p>{Product} · {year}</p>
+    <p class="mt-2">Отправляя форму, вы соглашаетесь на обработку контактов для связи по заявке. Сайт использует Яндекс.Метрику (cookies).</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

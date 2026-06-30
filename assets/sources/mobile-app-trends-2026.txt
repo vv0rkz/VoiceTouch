@@ -1,0 +1,2600 @@
+REPORT
+
+Mobile app trends:
+2026 edition
+A global benchmark of
+app performance
+
+With contributions from:
+
+Introduction: Evolution and opportunity in
+the mobile app industry �����������������������������������������������������������������������������������3
+AI transforms from strategic tool to core infrastructure in 2026 �������9
+
+Mobile app trends: 2026 edition
+
+Contents
+
+Mobile-first approach evolves into multi-platform strategy ��������������� 11
+Key takeaways & methodology �������������������������������������������������������������������� 13
+Gaming apps ����������������������������������������������������������������������������������������������������� 15
+Finding and keeping users �����������������������������������������������������������������������������17
+E-commerce/shopping ��������������������������������������������������������������������������������� 25
+Finding and keeping users ����������������������������������������������������������������������������27
+Finance apps���������������������������������������������������������������������������������������������������� 32
+Finding and keeping users ��������������������������������������������������������������������������� 34
+Conclusion: An exciting future for the mobile app industry ���������������� 41
+
+2
+
+Evolution and opportunity in
+the mobile app industry
+User behavior, new tech, and better data are fueling mobile growth in 2026
+Mobile app trends 2026 is here and we’re happy to report that
+the growth opportunities are as big as ever. In 2025, there were
+more than 112.1 billion app downloads, an estimated 5�8 billion
+unique smartphone users globally, and consumer spending
+rose 10�6% YoY to $167 billion. The app economy’s long-term
+outlook also remains strong, with the global market projected
+to exceed $1�23 trillion by 2035 and mobile technologies and
+services set to generate 8.4% of global GDP by 2030.
+
+Mobile app trends: 2026 edition
+
+INTRODUCTION
+
+Today is possibly the most data-rich time we’ve experienced
+so far in the marketing industry. With billions of data points
+to navigate and gain insights from, what serves us now?
+Advertisers need the ability to cut through the noise and
+surface data that is decision-ready. Success depends on
+dynamic and customizable dashboards to gain the big
+picture without losing transparency, alongside attribution
+that’s laser sharp.
+
+For mobile marketing and UA teams, 2025 was a critical period
+for experimentation with AI technologies, new automation
+solutions, and channel diversification. Teams continue to seek
+the latest and most effective growth channels, and setups have
+become increasingly customized, complex, and fragmented
+— making reliable and actionable data more paramount to
+campaign optimization and ROI than ever. In this responsive,
+user-led industry, 2026 is set to be another exciting and
+transformative year for mobile apps.
+3
+
+Add to this AI, which continues to increase its presence as
+a foundation in workflows across all industries and verticals,
+rather than an add-on. 2025 developments have taken AI from
+an enhancement to native architecture. ChatGPT, Gemini,
+and Anthropic all launched new models last year, and as many
+as 88% of businesses now report using AI in their daily work.
+That’s 13% up from previous year and 76% since ChatGPT’s
+launch in November 2022. Nearly two-thirds of organizations
+report, however, that they’re still in the experimentation or
+piloting phase, leaving a lot of room for AI solutions to make a
+real impact.
+
+As always, the mobile app trends report: 2026 edition
+equips you with data from thousands of apps across
+the gaming, e-commerce, and finance verticals to help
+benchmark performance and forecast goals� We cover
+the critical data and provide contextual analysis of what
+we’ve seen in the market last year, and apply it to now.
+Whatever your growth goals this year—adapting to regional
+dynamics, strengthening post-install uptake, customer
+profiles—benchmarking your data with market trends is
+key for sustainable results.
+
+Mobile app trends: 2026 edition
+
+Key to the fragmentation we’re experiencing is that we have
+more platforms and channels than ever before. Target users
+are across devices, across apps, and their behaviour changes
+fast. Macro-economic changes, mono versus microculture,
+streaming popularity—it all impacts our marketing strategy. The
+solution? Cross-channel attribution and linking infrastructure
+that keeps campaigns effective and user experiences seamless.
+
+4
+
+Mobile app trends: 2026 edition
+
+“As we head into 2026, mobile discovery will be driven less
+by linear funnels and more by participation. With users
+discovering, engaging, and converting through culture-led
+content across platforms, brands that design for communitydriven experiences, rather than interruptions, will be better
+positioned to drive impact across the full journey.”
+
+Deep Shah
+Global Head of AdTech
+Partnerships - Measurement,
+Data, Retail Media
+5
+
+Mobile app trends: 2026 edition
+
+Let’s set the scene by taking a look at the
+overall global numbers. According to Adjust
+data, app installs climbed 10% year-over-year
+(YoY) in 2025, while sessions rose 7%. Both
+metrics accelerated from 2024’s growth rates
+of 8% and 2%, respectively.
+
+App install and session growth January 2024 December 2025 (Global)
+
+Installs
+
+DEC 25
+
+NOV 25
+
+OCT 25
+
+SEP 25
+
+AUG 25
+
+JUL 25
+
+JUN 25
+
+MAY 25
+
+APR 25
+
+MAR 25
+
+FEB 25
+
+JAN 25
+
+DEC 24
+
+NOV 24
+
+OCT 24
+
+SEP 24
+
+AUG 24
+
+JUL 24
+
+JUN 24
+
+MAY 24
+
+APR 24
+
+MAR 24
+
+FEB 24
+
+The 10% overall growth of app installs
+shows a continued increase of global digital
+adoption and active, on-the-go engagement
+with business, commerce, and entertainment.
+
+JAN 24
+
+February 2025 marked the annual low for
+installs at 13% below the yearly average,
+before a recovery that brought December
+to 8% above average. Sessions mirrored this
+trajectory, closing the year 3% above the
+baseline.
+
+Sessions
+
+6
+
+Mobile app trends: 2026 edition
+
+App Tracking Transparency (ATT) opt-in
+rates among iOS users who permit tracking
+requests continued to rise into Q1 2026, with
+the industry average increasing from 35% in
+Q1 2025 to 38% in Q1 2026.
+
+ATT opt-in rates Q1 2026 v. Q1 2025 (Global)
+Industry-wide
+E-commerce/
+shopping
+Entertainment
+
+Gaming led with a 39% opt-in rate, while
+entertainment, finance, lifestyle, and social
+apps all improved YoY. Publications recorded
+one of the largest gains, rising from 18% to
+26%. E-commerce and shopping apps, on the
+other hand, dropped from 35% to 34%.
+
+Finance
+Food & drink
+Gaming
+Health & fitness
+Lifestyle
+Publications
+
+Communicating the value of opting-in to
+users requires personalized messaging. For
+gaming app users, it could look like explaining
+that tailored advertising means they’re more
+likely to see appealing titles than spammy
+ads. For finance it can mean transparently
+explaining how data is used to increase trust.
+
+Social
+Travel
+0%
+
+5%
+
+10%
+
+15%
+Q1 2025
+
+20%
+
+25%
+
+30%
+
+35%
+
+40%
+
+45%
+
+Q1 2026
+
+7
+
+Mobile app trends: 2026 edition
+
+“As paid media becomes more competitive, brands need to
+strategically invest in channels that help them reach new customers.
+App advertisers activating full-funnel campaigns, alongside unified,
+privacy-safe measurement, can better understand which channels
+are performing and where to invest. Channels with engaging ad
+formats, like Sponsored Snaps, App End Cards, and Playables (new
+inventory in Snapchat’s App Power Pack), can help drive connection
+and action - products in the App Power Pack are driving at least +25%
+lift in app installs.”
+Ozge Gulerman
+Head of Marketing
+Science
+
+8
+
+Marketers face countless questions daily about campaigns,
+creatives, and overall performance� Rather than functioning
+separately from marketing and measurement systems, AI can
+be embedded to help coordinate channel spend, segment
+users by predicted value, and adapt experiences in real time�
+THREE WAYS AI IS BEING OPERATIONALIZED IN 2026:
+
+Data analysis assistants
+Most marketers work with large swathes of data
+and inputs from multiple channels and sources�
+The ability to query and talk to that data in a natural
+language interface saves time on analysis and leads
+to faster business outcomes� Instead of waiting
+on reports from a data science team or spending
+hours comparing datasets and switching between
+tabs to uncover insights, you can rely on copilots/
+AI assistants to proactively surface exactly what’s
+needed in real-time, including custom reports and
+sharable visualizations�
+
+Smart audience segmentation
+Segmentation historically relied on static lists
+based on broad attributes such as age, gender,
+or location� These segments were manually built
+and rarely updated� Now, many segmentation
+approaches are dynamic and predictive� Marketers
+use first-party data and machine learning to group
+users based on behavior, intent, and likelihood to
+convert, automatically updating as user activity
+changes� Automation and AI let marketers build
+and update segments across channels�
+
+Learn more about Adjust Growth
+Copilot: Your AI-powered partner
+for smarter app growth.
+
+Mobile app trends: 2026 edition
+
+AI transforms from strategic tool
+to core infrastructure in 2026
+
+Generative AI enters its utility phase
+Generative AI is now evaluated by outcomes
+rather than output volume or novelty� Teams use
+it to systematically test creative variants, model
+user journeys, and tailor in-app messaging�
+However, maturity varies: most organizations
+report low or moderate GenAI maturity, while
+a small group with advanced deployment has
+reportedly achieved efficiency gains over 20%,
+highlighting the gap between experimentation
+and disciplined execution�
+9
+
+Mobile app trends: 2026 edition
+
+“In 2026, the complexity of mobile journeys will demand a
+shift from reporting performance to enabling decisions.
+As users move fluidly across apps, web, and commerce
+environments, AI-powered measurement will be essential
+to connecting intent with outcomes, helping marketers
+optimize for value across increasingly non-linear paths.”
+
+Deborah Bennett
+Head of App Ads,
+Commercialization,
+Privacy & Measurement
+10
+
+Mobile-first was the focus and strategic direction for
+businesses over the last decade� In 2026, this is evolving;
+multi-platform, multi-channel is our new standard� As
+consumers research on mobile web browsers, compare
+options on desktop, and complete purchases in-app, this
+creates critical blind spots and potential drop-off moments�
+Complicated consumer journeys and privacy constraints can
+lead to misattributed performance and inefficient budget
+allocation� It’s a well known challenge; only around 31% of
+marketers report complete satisfaction with their ability to
+unify and read data across platforms�
+
+Cross-platform measurement solves this by attributing
+users across devices—connecting a mobile web session to
+an in-app conversion, or an email click to an app download.
+It reveals how channels work together to drive value, rather
+than competing for last-click credit.
+
+Integrated measurement is a top strategic priority for the year
+ahead. Marketers need to look at eliminating barriers between
+platforms and guide users directly to the exact in-app content
+intended. We see that our TrueLink clients implementing high
+quality deep linking consistently increase their conversions
+and strengthen brand reputation.
+
+Mobile app trends: 2026 edition
+
+Mobile-first approach evolves into
+multi-platform strategy
+
+To elevate deep linking and engagement quality even
+further, we recommend using tools like Audiences for
+user segmentation and effective retargeting. Running this
+alongside web-to-app solutions ensures omni-channel
+experiences remain scalable and effective.
+
+Learn more about Adjust’s TrueLink for deep
+linking and additional solutions for user
+engagement.
+
+11
+
+Mobile app trends: 2026 edition
+
+“With discovery, engagement, and conversion spanning
+screens and devices, advertisers need unified measurement
+and optimization to understand how mobile and TV work
+together to drive performance across the full funnel. You
+don't "click" your TV the way you do on mobile devices, and
+new technology and partnerships are crucial to accurately
+measuring impact.”
+
+Jeff Katz
+Head of
+Emerging Sales
+12
+
+%
+
+5
+%
+
+Global e-commerce app
+sessions increased 5%.
+
+76
+
+LATAM led finance app growth
+with installs and sessions up 76%
+and 57%, respectively.
+
+9.6
+
+E-commerce session lengths
+declined from 10.04 minutes in
+2024 to 9.6 minutes in 2025.
+
+%
+
+30
+
+Cost per install for gaming apps
+rose globally by 30% to $0.56 in
+2025.
+
+%
+
+37
+%
+
+27
+%
+
+8
+1.13
+
+Casual games recorded 19% install
+growth alongside a 37% boost in
+sessions. Hyper casual sessions
+grew 31%.
+
+The methodology
+
+Mobile app trends: 2026 edition
+
+Key takeaways & methodology
+
+VERTICALS:
+
+E-commerce/shopping, finance/fintech, gaming
+REGIONS:
+
+Gaming retention remained flat
+YoY, with day 1 at 27% and day 30
+at 5%.
+
+Global finance app session lengths
+increased 8% YoY to 7.18 minutes
+in 2025.
+
+Global, APAC, Europe, LATAM, MENA, North America
+DATASET:
+
+A mix of Adjust’s top 5,000 apps and the total dataset
+of all apps tracked by Adjust� Our data comes from two
+sources, one including a list of 45 countries and one with
+approximately 250 based on the ISO 3166-1 standard�
+DATE RANGE:
+
+January 2024 - January 2026
+Data is based on aggregated, anonymized data from apps
+tracked by Adjust and may not reflect the entire global
+app market� Unless otherwise noted, all figures in this
+report come from Adjust data�
+
+The global paid/organic ratio
+for finance apps increased to 1.13
+in 2025.
+
+13
+
+Mobile app trends: 2026 edition
+
+“In 2026, sustainable app growth will depend on capturing user
+journeys across web, app, and other connected environments. It’s
+no longer sufficient to view users in device silos when we know that
+conversion is influenced by multiple touchpoints. Uncovering what
+those touchpoints are, the amount of influence they hold, and how
+you can seamlessly guide users between them will empower effective
+budget allocation, better ROI, and real business impact from
+marketing efforts.”
+
+Tiahn Wetzler
+Director,
+Marketing
+14
+
+Gaming apps
+
+Mobile app trends: 2026 edition
+
+PART 1
+
+15
+
+Eight of the top 10 mobile
+games in 2025 each
+generated more than $1
+billion in player spending�
+
+1
+
+Block Blast!
+Puzzle
+
+6
+
+Ludo King
+Family, board
+
+2
+
+ROBLOX
+Action, adventure
+
+7
+
+Hole.io
+Sports, casual
+
+3
+
+Garena Free Fire
+Action
+
+8
+
+Vita Mahjong
+Card, board
+
+4
+
+Subway Surfers
+Action, casual
+
+9
+
+EA SPORTS FC Mobile Soccer
+Sports
+
+5
+
+Pizza Ready!
+Simulation
+
+10
+
+My Talking Tom 2: Pet Game
+Casual
+
+Mobile app trends: 2026 edition
+
+$1B
+
+Top 10 gaming apps by downloads, worldwide, 2025
+
+80%
+Source:
+
+The number of global
+mobile gamers reached
+nearly 3 billion in 2025,
+representing more than
+80% of the global gaming
+population�
+
+What we’re keeping an eye on in 2026: Live-ops–driven monetization, the impact of web stores on player
+spending and user experiences, mobile–PC–cloud convergence in mid-core genres, and the growing role
+of AI in personalization across monetization and gameplay�
+
+16
+
+Mobile app trends: 2026 edition
+
+Finding and keeping users
+MENA had 2% install growth and a 7%
+sessions increase YoY in 2025. Europe
+and LATAM both saw install decreases
+(-7% and -9%). Sessions rose 3% in Europe
+and remained almost flat in LATAM (0.4%).
+APAC declined marginally across both
+metrics. Installs in North America dropped
+5% and sessions decreased by 2%.
+
+Gaming app install and session growth percentages
+YoY 2024 - 2025
+7%
+
+8%
+
+Installs
+Sessions
+
+6%
+
+3%
+
+4%
+
+2%
+
+1%
+
+2%
+
+0.4%
+
+0%
+
+-0.4%
+-2%
+
+-4%
+
+-1%
+
+-2%
+
+-3%
+-5%
+
+-6%
+
+-7%
+
+-8%
+
+-9%
+
+-10%
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+North America
+
+17
+
+Install and session goals differ by
+monetization model. Between 2024 and
+2025, hyper casual's install share grew from
+27% to 29.1%, while its session share (which
+also increased) sat at 11% and 15.3%. Its focus
+is primarily on high-turnover and revenue via
+in-app advertising, which results in this large
+volume or installs and smaller share
+of sessions.
+
+Gaming app installs and sessions by subvertical 2025 (Global)
+
+1%
+1%
+
+1%
+1%
+
+3%2%
+
+1%
+8%
+5%
+
+9%
+
+3%
+
+3%
+
+1%
+
+2%
+1%
+
+1%
+
+2%
+
+17%
+
+7%
+
+1%
+
+2%
+
+1%
+3%
+
+5%
+
+2%
+10%
+
+3%
+1%
+
+5%
+4%
+
+10%
+13%
+
+10%
+
+7%
+
+1%
+
+1%
+15%
+
+29%
+
+9%
+
+1%
+
+Action
+
+Puzzle
+
+Adventure
+
+Racing
+
+Arcade
+
+RPG
+
+Board
+
+Simulation
+
+Card
+
+Slots
+
+Casino
+
+Sports games
+
+Casual
+
+Strategy
+
+Family
+
+Swap
+
+Hybrid casual
+
+Trivia
+
+Hyper casual
+
+Word
+
+Mobile app trends: 2026 edition
+
+In 2025, hyper casual games once again
+accounted for the largest share of gaming
+app installs (29.1%), with their session
+contribution reaching a smaller 15.3%.
+Casual and hybrid casual games each
+captured just over 10% of installs, along with
+7% and 8.5% of sessions, respectively. Puzzle
+games made up 10% of installs and 12.9% of
+sessions. Meanwhile, action games converted
+8% of installs into 17.1% of sessions. Simulation
+games represented 8.5% of installs and 5%
+of sessions, and sports games contributed
+3% and 6.8%. Strategy, RPG, and racing each
+remained below 3% of installs.
+
+Music
+
+1%
+Installs
+
+Sessions
+
+With the success of hybrid casual, and rising UA costs, however, hyper casual's session increase does indicate the
+addition of retention elements to drive up ROI for certain segments. Action, puzzle, and sport games, at the other end
+of the spectrum, generate a larger share of sessions that installs because of optimization toward repeat gameplay and
+whale/dolphin monetization models built around retention and LTV.
+
+18
+
+Gaming app install and session growth percetanges by
+subvertical YoY 2024 - 2025 (Global)
+70%
+
+Installs
+57%
+
+60%
+50%
+
+Strategy games led session growth at +57%
+despite flat install growth, demonstrating
+the large number of loyal users the genre
+has. Casino and slots both achieved strong
+install growth of 22% and 46%, but sessions
+decreased 5% in each category, meaning
+churn may need to be addressed.
+
+Sessions
+
+Mobile app trends: 2026 edition
+
+Installs of casual games grew 19% YoY in 2025,
+alongside a boost of 37% in sessions. As we
+explored above, despite being an install-led
+category, hyper casual’s sessions increased
+31%—much higher than their 4% install
+increase.
+
+46%
+37%
+
+40%
+
+31%
+30%
+22%
+20%
+
+19%
+15%
+
+15%
+
+12%
+
+11%
+
+18%
+14%
+9%
+
+10%
+
+8%
+
+7%
+
+4%
+
+2%
+
+0%
+-2%
+
+-1%
+-5%
+
+-10%
+
+-9%
+
+-10%
+
+-6%
+
+-5%
+-9%
+
+-3%
+
+-8%
+
+-20% -18%
+
+W
+or
+d
+
+St
+ra
+te
+gy
+
+Sp
+or
+ts
+
+Sl
+ot
+s
+
+Si
+m
+ul
+at
+io
+n
+
+RP
+G
+
+Ra
+ci
+ng
+
+Pu
+zz
+le
+
+ca
+su
+al
+
+ca
+su
+al
+
+H
+yp
+er
+
+as
+ua
+l
+
+H
+yb
+rid
+
+C
+
+as
+in
+o
+C
+
+ar
+d
+C
+
+Ac
+tio
+n
+
+-30%
+
+TIP: To address churn, send
+welcome notifications and benefits,
+adding daily streaks and motivation
+hooks, and utilize attribution
+dashboards to ensure ad channels
+are delivering installs with good LTV.
+
+19
+
+Gaming app session lengths
+2024 - 2025
+
+Gaming app session per user per day
+on day 0 2024 - 2025 (Global)
+
+Global
+
+2024
+
+2
+
+2024
+
+2025
+
+1.8
+
+2025
+
+1.6
+
+APAC
+
+Mobile app trends: 2026 edition
+
+Global gaming session lengths shortened
+to 30 minutes in 2025, down from 30.43.
+APAC maintained the longest session
+length at 33.14 minutes, albeit down from
+the prior year. MENA and LATAM increased
+their session durations to 30.88 and 25.44
+minutes, while Europe declined to 27.15 and
+North America rose to 24.77.
+
+1.4
+1.2
+
+Europe
+
+1
+LATAM
+
+0.8
+0.6
+
+MENA
+0.4
+0.2
+
+North America
+
+0
+0
+
+5
+
+10
+
+15
+
+20
+
+Time in minutes
+
+25
+
+30
+
+35
+
+40
+
+A
+Ad Act ll
+ve ion
+nt
+Ar ure
+ca
+d
+Bo e
+ar
+d
+C
+C ard
+as
+C ino
+as
+u
+H
+yb Fa al
+m
+r
+i
+d
+H
+yp ca ily
+er su
+c al
+Id asu
+le al
+RP
+M G
+u
+Pu sic
+z
+Ra zle
+ci
+n
+Si R g
+m PG
+ul
+at
+io
+Sl n
+o
+Sp ts
+St ort
+ra s
+te
+g
+Sw y
+ap
+Tr
+iv
+W ia
+or
+d
+
+In 2025, day 0 sessions per user remained
+unchanged at 1.65 globally across gaming
+apps. Most subverticals showed minimal
+year-over-year movement. However, family
+games were a notable exception, increasing
+from 1.6 to 1.76. Swap and idle RPG recorded
+small decreases.
+
+BONUS
+
+• Casual games session lengths increased to 25.92 minutes, up 15%.
+• Hyper casual titles saw session durations climb by 13% to 21.56 minutes, in-line with the move toward retention elements in the genre.
+• Racing games captured longer play sessions—up 17% to 16.33 minutes.
+• Strategy game session lengths (along with the 57% increase in sessions!) grew 18%, hitting 37.51 minutes. This is a lot more monetizable
+time per user.
+
+20
+
+Gaming app CPI
+2024 - 2025 (Global)
+
+100%
+
+5
+
+2024
+
+90%
+
+4.5
+
+2025
+
+80%
+
+4
+
+70%
+
+3.5
+
+60%
+
+3
+
+40%
+
+2.5
+2
+
+30%
+
+1.5
+
+20%
+
+1
+
+10%
+
+0.5
+
+0%
+0
+
+1
+
+2
+
+3 4 5 6
+
+7
+
+8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+
+Day after install
+2024 (All)
+
+2025 (All)
+
+2024 (Hyper casual)
+
+2025 (Hyper casual)
+
+0
+
+A
+Ad Act ll
+ve ion
+nt
+Ar ure
+ca
+d
+Bo e
+ar
+d
+C
+C ard
+as
+C ino
+as
+u
+H
+yb Fa al
+m
+H rid c ily
+yp a
+er su
+c al
+Id asu
+le al
+RP
+M G
+u
+Pu sic
+z
+Ra zle
+ci
+n
+Si R g
+m PG
+ul
+at
+io
+Sl n
+o
+Sp ts
+o
+St rt
+ra s
+te
+g
+Sw y
+a
+Tr p
+iv
+W ia
+or
+d
+
+$USD
+
+50%
+
+Retention rates across gaming apps showed
+minimal change from 2024 to 2025. For all
+games, day 1 retention remained at 27%, day 7
+at 13%, day 14 at 8%, and day 30 at 5%. Hyper
+casual, as usual, starts strong but drops more
+throughout the month as users churn to new
+titles: day 1 was 27%, day 7 8%, day 14 6%, and
+day 30 2%.
+
+Mobile app trends: 2026 edition
+
+Gaming app retention rates
+2024 - 2025 (Global)
+
+Gaming CPI rose globally to $0.56 in 2025,
+up 30%. Slots, idle RPG, and strategy had the
+largest increases—reaching $4.47, $3.19, and
+$1.03, respectively. CPIs for casino, family,
+and swap games decreased.
+
+BONUS
+
+• Day 1 retention for family games jumped to 23%, up 5 percentage points.
+• Action and arcade apps each gained 1 percentage point in day 1 retention, reaching 19% and 20%.
+
+21
+
+BONUS
+
+• APAC’s gaming paid/organic ratio
+increased 45% to 2.97 in 2025.
+• Gaming app paid/organic ratio in
+Europe jumped from from 2.53 to
+3.18.
+• LATAM exhibited the highest
+reliance on paid acquisition, with a
+ratio of 4.23.
+
+Gaming app paid/organic ratio 2024 - 2025 (Global)
+2024
+
+All
+Action
+Adventure
+Arcade
+Board
+Card
+Casino
+Casual
+Family
+Hybrid casual
+Hyper casual
+Idle RPG
+Music
+Puzzle
+Racing
+RPG
+Simulation
+Slots
+Sports
+Strategy
+Swap
+Trivia
+Word
+
+2025
+
+0
+
+2
+
+4
+
+6
+
+8
+
+10
+
+Mobile app trends: 2026 edition
+
+The paid/organic ratio for gaming apps
+increased across most subverticals in 2025,
+with the global share up from 2.07 to 3.33
+(+61%). The largest increases were recorded
+in casino (+223% to 11.05), casual (+139%
+to 7.16), and slots (+447% to 5.63). Hyper
+casual also rose to 4.56. Racing was the only
+subvertical to decline, decreasing to 2.45.
+More reliance on paid across the board
+indicates gaming apps are battling it out to
+catch user attention.
+
+12
+
+22
+
+12
+
+2024
+2025
+
+10
+
+8
+
+6
+
+4
+
+2
+
+as
+in
+o
+C
+as
+ua
+l
+F
+H
+yb am
+rid ily
+c
+H
+yp asu
+al
+er
+ca
+su
+a
+Id
+le l
+RP
+G
+M
+us
+ic
+Pu
+zz
+le
+Ra
+ci
+ng
+RP
+Si
+G
+m
+ul
+at
+io
+n
+Sl
+ot
+s
+Sp
+or
+St ts
+ra
+te
+gy
+Sw
+ap
+Tr
+iv
+ia
+W
+or
+d
+
+C
+
+C
+
+ar
+d
+
+0
+
+Al
+l
+Ac
+Ad tio
+ve n
+nt
+ur
+e
+Ar
+ca
+de
+Bo
+ar
+d
+
+With user acquisition costs at a premium,
+the focus has moved from adding partners
+to identifying which channels deliver users
+with the highest proven or predicted lifetime
+value (pLTV). Genres such as idle RPG and
+simulation, built on hybrid monetization and
+higher engagement, are expanding their
+networks to test channels like interactive
+playables and web-to-app funnels. Genres
+dependent on high-volume, ad-driven
+installs are instead concentrating spend on a
+smaller set of partners that continue to deliver
+efficient scale.
+
+Gaming partners per app 2024 - 2025 (Global)
+
+Mobile app trends: 2026 edition
+
+Gaming apps averaged 5.3 partners in 2025,
+down from 6 the prior year. Hybrid casual, idle
+RPG, and simulation went against this pattern,
+expanding to 9.8, 6.7, and 6.8 partners. Casual,
+slots, hyper casual, and swap narrowed their
+networks to 4.3, 4.3, 5.5, and 5.2.
+
+23
+
+Source:
+
+In addition to adapting creatives to the expectations of
+users arriving from specific channels, creative customization
+also extends to platform-level optimization, where iOS and
+Android audiences respond to different ad formats. Analysis
+from Alison.Ai shows that creatives are no longer one-size
+fits all, and that applying the right elements in the right
+environment helps unlock stronger engagement and more
+efficient performance.
+
+FREE-OFFER TEXT
+
+‘PLAY NOW!’
+CTA TEXT
+
+iOS users respond well to a sound
+off design (+24%), that open with
+close-up shots (+16%) of gameplay
+(+45%), introduce free-offer text
+early (+30%), and feature a large
+centered logo (+29%) at the end
+paired with the CTA text ‘Play
+Now!’ (+14%).
+
+Mobile app trends: 2026 edition
+
+Tailoring creatives
+to messaging
+
+SPLIT SCREEN
+
+The effectiveness of creative elements depends on
+both vertical and operating systems. Gaming and
+non-gaming creatives respond differently to the same
+elements, and iOS and Android environments further
+influence performance outcomes. Audio choices,
+scene pacing, text placement, and CTA usage vary
+in effectiveness by operating system, making OSspecific creative decisions critical to performance.
+
+FALLING COINS
+
+Android users respond well to
+videos that use sound effects
+(+12%), split-screen (+51%) scenes
+showcasing gameplay (+13%), and
+multiple scenes (+42%), with an end
+card that omits a CTA (+31%) but
+features falling coins (+11%).
+24
+
+E-commerce/
+shopping apps
+
+Mobile app trends: 2026 edition
+
+PART 2
+
+25
+
+1
+
+Temu
+Shopping (General)
+
+6
+
+Alibaba.com
+Shopping (General)
+
+2
+
+SHEIN
+Women's apparel
+
+7
+
+Flipkart
+Shopping (General)
+
+3
+
+Amazon
+Shopping (General)
+
+8
+
+Blinkit
+Shopping (General)
+
+4
+
+Meesho
+Shopping (General)
+
+9
+
+AliExpress
+Shopping (General)
+
+5
+
+Shopee
+Shopping (General)
+
+10
+
+Mercado Libre
+Shopping (General)
+
+Global e-commerce app
+downloads increased from
+4�36 billion in 2019 to 6�35
+billion in 2025, representing
+growth of more than 45%
+over the period�
+
+Mobile app trends: 2026 edition
+
+6.35 B
+
+Top 10 shopping apps by downloads, worldwide, 2025
+
+$2.47 TR
+Source:
+
+The global live commerce
+market size is expected to
+approach $2�47 trillion by
+2033�
+
+What we’re keeping an eye on in 2026: AI-driven product discovery and personalization such as personal
+shopping agents, sizing assistants and recommended items, agentic commerce to find sale items, and
+automated purchasing� Social and live commerce growth are likely to continue�
+
+26
+
+Mobile app trends: 2026 edition
+
+Finding and keeping users
+Global e-commerce app installs fell 10%
+YoY in 2025, even as sessions increased 5%.
+The install decline was most pronounced
+in February (8% below average), before a
+Q4 rebound of 6% and 4% in November
+and December, typical of the vertical’s
+busy period. Sessions followed a similar arc,
+dropping 11% below average in February, but
+hitting 10% above average by November and
++5% in December.
+
+E-commerce app install and session growth
+percentages YoY 2024 - 2025
+
+E-commerce app install and session growth
+January 2024 - December 2025 (Global)
+Installs
+
+40%
+
+Installs
+
+Sessions
+
+Sessions
+
+30%
+30%
+17%
+
+20%
+
+10%
+
+5%
+
+7%
+
+6%
+
+0%
+-0.7%
+-10%
+-10%
+
+-11%
+
+-20%
+
+-11%
+
+-17%
+
+DEC 25
+
+NOV 25
+
+SEP 25
+
+OCT 25
+
+AUG 25
+
+JUL 25
+
+JUN 25
+
+MAY 25
+
+APR 25
+
+MAR 25
+
+FEB 25
+
+JAN 25
+
+DEC 24
+
+OCT 24
+
+NOV 24
+
+SEP 24
+
+JUL 24
+
+AUG 24
+
+JUN 24
+
+APR 24
+
+MAY 24
+
+FEB 24
+
+MAR 24
+
+-22%
+JAN 24
+
+LATAM was the highest performing region,
+with 17% install growth and a 30% jump in
+sessions. In APAC, installs grew 7% while
+sessions remained stable (-0.7%). Europe
+presented a mixed picture, with installs
+decreasing 22% while sessions edged up 6%.
+MENA and North America both saw declines
+across installs and sessions.
+
+-0.6%
+
+-30%
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+North America
+
+BONUS
+
+• Installs for deal discovery apps rose 2% YoY in 2025, with sessions growing 6%.
+• Marketplace and classifieds sessions increased 4% YoY.
+• Shopping app sessions went up by 7% YoY.
+
+27
+
+E-commerce app session
+lengths 2024 - 2025
+
+E-commerce sessions per user per day on day 0
+2024 - 2025 (Global)
+2024
+
+Global
+
+2025
+
+APAC
+
+2024
+2025
+
+1.4
+1.2
+1
+
+Europe
+
+Global e-commerce day 0 sessions per user
+decreased from 1.37 to 1.36 in 2025. Most
+regions (APAC, Europe, MENA, and North
+America) saw declines, and LATAM increased
+from 1.35 to 1.36.
+
+1.6
+
+Mobile app trends: 2026 edition
+
+The average global e-commerce app session
+length declined YoY in 2025, down from
+10.04 to 9.6 minutes. APAC (9.42 to 9.14),
+Europe (10.87 to 10.53), and MENA (9.56
+to 8.61) recorded decreases, while North
+America and LATAM remained unchanged at
+8.69 and 8.58 minutes, respectively.
+
+0.8
+
+LATAM
+
+0.6
+MENA
+0.4
+North America
+
+0.2
+0
+
+2
+
+4
+
+6
+Time in minutes
+
+8
+
+10
+
+12
+
+0
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+North America
+
+Shorter e-commerce app session lengths can indicate that an important shift in user behavior: customers are making faster,
+more focused purchasing decisions. If session lengths are decreasing but conversions are up, there’s no issue. If you’re losing
+user attention and seeing a drop in ROI, however, addressing churn points to increase retention and purchase completion
+should be your focus.
+
+28
+
+E-commerce app CPI 2024 - 2025 (Global)
+BONUS
+
+100%
+
+2.5
+
+2024
+
+90%
+
+2025
+
+80%
+
+2
+
+70%
+60%
+1.5
+$USD
+
+50%
+40%
+30%
+
+1
+
+20%
+10%
+0%
+
+0.5
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+
+Day after install
+2024
+
+2025
+
+Retention rates for e-commerce apps decreased slightly YoY
+in 2025. Day 1 retention dipped from 13.2% to 12.6%, and day 7
+retention eased from 6.3% to 6%. Day 14 figures hovered near
+4.4%, with day 30 retention remaining flat at 3%.
+
+0
+All
+
+Deal discovery
+
+Marketplace &
+classifieds
+
+Shopping
+
+Cost per install (CPI) for global e-commerce apps declined from
+$1 to $0.98 in 2025. Subvertical trends diverged as deal discovery
+CPI rose from $1.44 to $2.26, while marketplace and classifieds
+dropped from $0.99 to $0.88, and shopping decreased from
+$0.93 to $0.91.
+
+• Retention for marketplace and
+classifieds decreased in 2025,
+with day 1, 7, and 14 each declining
+one percentage point to 24%,
+14%, and 11%. Day 30 retention
+remained at 8%.
+• Shopping day 1 retention declined
+one percentage point to 12%
+in 2025, while day 7, 14, and 30
+remained at 6%, 4%, and 2%.
+• CPI declined in APAC from $1.27
+in 2024 to $0.68 in 2025, and in
+North America from $2.61 to $2.49.
+• Europe’s CPI climbed from $1.83 to
+$2.25, and MENA’s rose from $0.45
+to $0.51.
+
+Mobile app trends: 2026 edition
+
+E-commerce app retention rates
+2024 - 2025 (Global)
+
+29
+
+E-commerce app paid/organic ratio 2024 - 2025
+2024
+2025
+
+Global
+
+Mobile app trends: 2026 edition
+
+The global median paid/organic ratio for
+e-commerce apps increased from 0.48
+in 2024 to 0.54 in 2025, demonstrating a
+greater reliance on paid acquisition than on
+organic installs. Paid share grew most notably
+in MENA (+16% from 0.54 to 0.63), APAC
+(+14% from 0.43 to 0.49), and North America
+(+10% from 0.38 to 0.42), while LATAM and
+Europe saw declines.
+
+APAC
+
+Europe
+
+LATAM
+
+BONUS
+MENA
+
+The global paid/organic ratio for
+shopping apps grew to 0.57, up 14%.
+
+North America
+
+0
+
+0.1
+
+0.2
+
+0.3
+
+0.4
+
+0.5
+
+0.6
+
+0.7
+
+30
+
+E-commerce partners per app 2024 - 2025 (Global)
+12
+
+2024
+2025
+
+10
+
+Mobile app trends: 2026 edition
+
+Despite an increase in paid share, e-commerce
+apps worked with fewer partners on average
+in 2025, down to 6.3. Deal discovery and
+marketplace apps increased their partner
+counts to 9 and 10 (still a large number
+of partners). Shopping apps decreased
+fractionally to 6. This suggests advertisers
+are choosing to invest in a smaller stack of ad
+networks which prove to deliver higher quality
+users. This is also reflected in the observed
+decrease of overall installs but higher sessions
+overall YoY.
+
+8
+
+6
+
+4
+
+2
+
+0
+All
+
+Deal discovery
+
+Marketplace &
+classifieds
+
+Shopping
+
+31
+
+Finance apps
+
+Mobile app trends: 2026 edition
+
+PART 3
+
+32
+
+1
+
+PhonePe
+Digital wallets & P2P payments
+
+6
+
+Google Pay
+Digital wallets & P2P payments
+
+2
+
+Airtel Thanks
+Digital wallets & P2P payments
+
+7
+
+Google Wallet
+Digital wallets & P2P payments
+
+3
+
+PayPal
+Digital wallets & P2P payments
+
+8
+
+Binance
+Cryptocurrency
+
+4
+
+Navi
+Lending
+
+9
+
+ShopeePay
+Digital wallets & P2P payments
+
+5
+
+Paytm
+Digital wallets & P2P payments
+
+10
+
+UnionPay APP
+Digital wallets & P2P payments
+
+The number of digital wallet
+users reached 4�5 billion in
+2025�
+
+Mobile app trends: 2026 edition
+
+4.5 B
+
+Top 10 finance apps by downloads, worldwide, 2025
+
+$13.67 TN
+The global neobanking
+market is forecast to reach
+an estimated $13�67 trillion
+by 2031�
+
+Source:
+
+What we’re keeping an eye on in 2026: Loyalty programs as retention drivers, the resurgence of interest
+in crypto in the mainstream, digital wallets increasing market share, and the integration of diverse services
+into payment apps (inspired by super apps)�
+
+33
+
+Mobile app trends: 2026 edition
+
+Finding and keeping users
+
+Installs
+
+DEC 25
+
+NOV 25
+
+OCT 25
+
+SEP 25
+
+AUG 25
+
+JUL 25
+
+JUN 25
+
+MAY 25
+
+APR 25
+
+MAR 25
+
+FEB 25
+
+JAN 25
+
+DEC 24
+
+NOV 24
+
+OCT 24
+
+SEP 24
+
+AUG 24
+
+JUL 24
+
+JUN 24
+
+MAY 24
+
+APR 24
+
+MAR 24
+
+FEB 24
+
+Finance app install and session growth January 2024 December 2025 (Global)
+
+JAN 24
+
+Finance app installs dropped 4% YoY
+in 2025, while sessions rose 21%. The
+sessions boost is likely linked to banking
+and payments apps increasingly becoming
+part of daily life globally. Installs lagged
+throughout the first half of the year, with
+February 14% below the yearly average,
+but were up 8% vs. average by December.
+
+Sessions
+
+34
+
+Finance app install and session growth percentages YoY
+2024 - 2025
+76%
+
+80%
+
+Installs
+Sessions
+
+70%
+
+Mobile app trends: 2026 edition
+
+LATAM dominated regional growth with +76%
+install growth YoY and +57% for sessions.
+MENA followed with 42% growth in installs
+and a 10% increase in sessions. APAC
+combined 5% install growth with a huge 50%
+increase in sessions. Europe also advanced
+across both metrics, +15% in installs and +19%
+in sessions. North America saw boosts of 5%
+and 17%.
+
+57%
+
+60%
+50%
+50%
+
+42%
+40%
+30%
+21%
+
+BONUS
+
+• In 2025, crypto app installs
+grew 16% YoY.
+• Payment app installs increased
+2% YoY, sessions grew 22%.
+• Stock trading apps increased
+12% YoY.
+
+19%
+
+20%
+
+17%
+
+15%
+
+10%
+
+10%
+
+5%
+
+5%
+
+0%
+-10%
+
+-4%
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+North America
+
+35
+
+Finance app session per user per day on day 0
+2024 - 2025
+
+2024
+Global
+
+2025
+
+1.8
+
+2024
+2025
+
+1.6
+1.4
+
+APAC
+
+Mobile app trends: 2026 edition
+
+Finance app session lengths 2024 - 2025
+
+1.2
+Europe
+1
+LATAM
+
+0.8
+0.6
+
+MENA
+
+0.4
+North America
+
+0.2
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+Time in minutes
+
+Global finance app session lengths increased to 7.18 minutes in
+2025, up 8%. North America led at 8.43 minutes, with LATAM
+also advancing to 5.87. Session lengths declined in APAC (7.07 to
+6.94), Europe (5.77 to 5.62), and MENA (6.61 to 6.39).
+
+0
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+North America
+
+Day 0 sessions per user for finance apps globally dipped YoY
+from 1.52 to 1.48. Decreases were seen in APAC (1.53 to 1.47),
+LATAM (1.53 to 1.5), and MENA (1.47 to 1.44), while Europe and
+North America’s numbers were unchanged.
+
+36
+
+Finance app CPI 2024 - 2025
+
+100%
+
+In 2025, day 1 retention for finance apps
+declined from 13% to 12%, while day 7
+remained stable at 6% and day 30
+dropped from 3% to 2%.
+
+8
+
+90%
+7
+80%
+6
+
+60%
+
+5
+$USD
+
+70%
+
+50%
+40%
+
+Finance app CPI decreased across all
+regions in 2025. Globally, CPI fell from
+$1.51 to $1.13, with the largest reductions in
+Europe ($7.37 to $4.75) and North America
+($7.03 to $4.13). APAC, LATAM, and MENA
+also saw lower CPIs.
+
+4
+3
+
+30%
+
+2
+
+20%
+10%
+
+1
+
+0%
+0
+
+1
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30
+
+Day after install
+2024
+
+2025
+
+Mobile app trends: 2026 edition
+
+Finance app retention rates
+2024 - 2025 (Global)
+
+0
+Global
+
+APAC
+
+Europe
+
+LATAM
+
+2024
+
+2025
+
+MENA
+
+North America
+
+BONUS
+
+• Crypto CPI decreased from $5.17 in 2024 to $2.9 in 2025, indicating a drop in competition and urgency.
+• Payment CPI moved in the opposite direction, rising 29% to $1.44.
+• Banking CPI declined 18% to $2.09.
+
+37
+
+Finance apps moved more toward paid
+acquisition across all regions in 2025—likely
+linked to the drop in costs� The global paid/
+organic ratio climbed to 1�13, with LATAM’s
+increase to 3�26 the most pronounced�
+APAC climbed to 1�41� Europe, MENA,
+and North America maintained
+comparatively lower ratios of 0�56, 0�69,
+and 0�51, respectively�
+
+2024
+Global
+
+2025
+
+Mobile app trends: 2026 edition
+
+Finance app paid/organic ratio 2024 -2025
+
+APAC
+
+Europe
+
+LATAM
+
+MENA
+
+BONUS
+
+• Stock trading paid/organic ratio
+climbed from 0.34 to 0.63, an 83%
+increase.
+• Crypto followed suit, increasing
+their paid/organic ratio 43%, from
+0.51 to 0.72.
+
+North America
+
+0
+
+0.5
+
+1
+
+1.5
+
+2
+
+2.5
+
+3
+
+3.5
+
+38
+
+Partner counts for finance apps rose from
+5�7 to 5�8 on average in 2025� Growth was
+more pronounced at the subvertical level�
+Banking apps expanded to 8�4 partners
+and payment apps to 12�4, while crypto and
+stock trading apps reached 8 and 11�9�
+
+14
+
+Installs
+Sessions
+
+12
+
+Mobile app trends: 2026 edition
+
+Finance partners per app 2024 - 2025 (Global)
+
+10
+
+8
+
+Crypto and stock trading apps' breadth
+of partners is likely an effect of their
+industries’ volatile nature and need for fast,
+reactive actions based on the market�
+
+6
+
+4
+
+2
+
+0
+All
+
+Bank
+
+Crypto
+
+Payment
+
+Stock trading
+
+39
+
+Mobile app trends: 2026 edition
+
+CONCLUSION
+
+An exciting future for the mobile
+app industry
+In 2026, the playbook of chasing one channel at a time or pursuing isolated metrics doesn't work anymore�
+With users jumping between devices and apps faster than ever, growth now depends on seeing the whole
+picture� In this environment, strategic clarity, grounded in how touchpoints contribute to long-term value,
+has become essential�
+We see this play out across every vertical; finance apps
+are part of daily life across the board and embedded
+features are becoming the norm. E-commerce is
+accelerating through AI personalization and agents,
+and gaming is balancing reach and high-volume UA
+with retention and sustained engagement.
+Data is still the foundation, but the bar for quality has
+been raised. App marketers need cross-channel attribution
+that removes blind spots and exposes trends, alongside
+AI insights that make data analysis faster and more effective,
+and next-generation solutions that enable campaign
+optimization and confident budget allocation based on
+aggregated data with ease.
+
+While execution will continue to vary by vertical, the
+outcome of these changes points in a shared strategic
+direction. The next phase of growth is architectural, not
+because of any single tool, but because of how these
+capabilities work together. Teams that build this kind
+of foundation—integrated, adaptable, and accountable—
+will be best positioned to navigate the complexity of
+2026 and help define what success looks like in a
+multi-platform world.
+
+Get in touch today or
+request a demo to learn
+more about Adjust’s
+attribution, next-generation
+solutions, and AI capabilities,
+and how we can accelerate
+your business growth.
+
+Request a demo
+
+40
+
+ABOUT ADJUST
+Adjust, an AppLovin (NASDAQ: APP) company, is trusted by marketers
+around the world to measure and grow their apps across platforms,
+from mobile to CTV and beyond� Adjust works with companies at every
+stage of the app marketing journey, from fast-growing digital brands
+to brick-and-mortar companies launching their first apps� Adjust’s
+powerful measurement and analytics suite provides visibility, insights
+and essential tools that drive better results�
+
+Learn more about Adjust at:
+www�adjust�com
+
+adjust�com
+
+@adjustcom
+
+This report is based on aggregated and anonymized data from apps tracked by Adjust between January 2024 and January 2026�
+Results may vary by vertical, region, and business model� Forecasts are based on third-party industry estimates and are subject to
+change� This report does not constitute financial, legal, or investment advice� All trademarks are the property of their respective owners�
+
+
