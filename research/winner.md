@@ -24,7 +24,7 @@
 - **Метрики/логи:** container stats или Prometheus/Loki.
 - Стретч: Kubernetes API (kind/k3s локально) — «senior»-showcase.
 
-## Стек (глобал — [constraints/tech-stack.md](constraints/tech-stack.md))
+## Стек (глобал — [constraints.md](constraints.md))
 
 Vite+React · Telegram-бот · **OpenAI/Claude** (function-calling) · Whisper (STT) · **GitHub OAuth** · **Postgres** (Neon/Render) · хост **Fly/Render**. RF-без-VPN снят (портфолио, не RF-бизнес). Цель-вакансии: СНГ-KZ/UZ + глобал/remote.
 

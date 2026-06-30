@@ -22,13 +22,10 @@
 research/
 ├── thesis · journey · diploma-criteria · unit-economics  ← диплом-ядро
 ├── search-brief · sweep-results · winner                 ← поиск + выбор
-├── niche-shortlist · SUMMARY                             ← старт + журнал
-├── _method/      ← методички автономного ханта
-│   ├── sweep.md          (свип ниш: СНГ + глобал)
-│   ├── transplant-hunt.md (Запад→CIS трансплант)
-│   └── graphical-hunt.md  (графические AI-продукты)
-├── attempts/     ← журнал-доказательства: 01–13 досье по нишам
-└── constraints/  ← tech-stack (глобал) · form-factor · ru-vpn (устар.)
+├── niche-shortlist · SUMMARY (журнал)                    ← старт + журнал
+├── constraints.md (стек) · presentation-outline.md       ← стек + слайды
+├── _method/      ← методички ханта: sweep · transplant-hunt · graphical-hunt
+└── attempts/     ← журнал-доказательства: 01–13 досье по нишам
 ```
 
 ## Текущий статус
@@ -36,4 +33,4 @@ research/
 - ✅ **Путь пройден:** ~270 ниш/моделей в 2 географиях + трансплант + графика → 0 защищённых ставок → **тезис доказан** (см. [thesis](thesis.md), [journey](journey.md)).
 - ✅ **Продукт выбран:** [Ops Copilot](winner.md) (под цель портфолио + диплom, moat не требуется).
 - ✅ **Экономика посчитана** ([unit-economics](unit-economics.md)): хрупко, сходится только на органике — валидный диплом-вывод.
-- ⬜ **Дальше:** сборка MVP → валидация (custdev+лендинг) → метрики → PMF. Карта продукта: [../development/README.md](../development/README.md) · [../OVERVIEW.md](../OVERVIEW.md).
+- ⬜ **Дальше:** сборка MVP → валидация (custdev+лендинг) → метрики → PMF. Карта продукта: [../development/README.md](../development/README.md) · [../README.md](../README.md).

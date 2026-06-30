@@ -19,7 +19,7 @@ development/
 ## Спек и стек
 
 - **Спек:** [projects/product/docs/OPS-COPILOT-SPEC.md](projects/product/docs/OPS-COPILOT-SPEC.md)
-- **Стек (глобал):** [../research/constraints/tech-stack.md](../research/constraints/tech-stack.md) — Node/TS · Telegram+Whisper · OpenAI/Claude · GitHub OAuth · Postgres · Fly/Render
+- **Стек (глобал):** [../research/constraints.md](../research/constraints.md) — Node/TS · Telegram+Whisper · OpenAI/Claude · GitHub OAuth · Postgres · Fly/Render
 
 ## Путь (релизы)
 
@@ -31,4 +31,4 @@ development/
 | **R3** | метрики + веб + (k8s) | |
 | — | лендинг + 8–12 custdev → метрики → PMF | `projects/validation/` · `notes/custdev-log.md` |
 
-Карта проекта: [../OVERVIEW.md](../OVERVIEW.md) · Research: [../research/README.md](../research/README.md)
+Карта проекта: [../README.md](../README.md) · Research: [../research/README.md](../research/README.md)
