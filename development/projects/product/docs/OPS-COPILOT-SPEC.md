@@ -1,6 +1,6 @@
 # Ops Copilot — концепт-спек (v1)
 
-> Продукт диплома «Стартап как диплом» + портфолио. Заменяет устаревший DEMO-SPEC.md (был под оценщика). Связь: winner [../../../../research/03-winner.md](../../../../research/03-winner.md) · критерии [../../../../research/11-diploma-criteria-map.md](../../../../research/11-diploma-criteria-map.md) · стек [../../../../research/constraints/tech-stack.md](../../../../research/constraints/tech-stack.md).
+> Продукт диплома «Стартап как диплом» + портфолио. Заменяет устаревший DEMO-SPEC.md (был под оценщика). Связь: winner [../../../../research/winner.md](../../../../research/winner.md) · критерии [../../../../research/diploma-criteria.md](../../../../research/diploma-criteria.md) · стек [../../../../research/constraints/tech-stack.md](../../../../research/constraints/tech-stack.md).
 
 ## 1. One-liner
 

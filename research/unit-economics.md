@@ -1,4 +1,4 @@
-# 12 — Юнит-экономика Ops Copilot (модель v1)
+# Юнит-экономика Ops Copilot (модель v1)
 
 > Фреймворк — курс [unit-economics-course](../assets/sources/unit-economics-course.txt) (CAC, LTV, Contribution, Break-even, Payback). Тип юнита — **B2B SaaS** (аналог кейса TeamCRM). Это **модель на бенчмарках** — уточняется реальными данными из custdev/лендинга/MVP (тогда же — доверительные интервалы). Критерий диплома: экономика посчитана; вывод честный (в т.ч. «не сходится» = валидно).
 

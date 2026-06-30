@@ -4,7 +4,7 @@
 
 ## Workflow
 
-1. Copy `_template/` → `{slug}/` (slug from `research/03-winner.md`)
+1. Copy `_template/` → `{slug}/` (slug from `research/winner.md`)
 2. Fill copy from `research/04-landing-brief.md`
 3. Embed Tally form (**82 SHOULD** — register tally.so, TG notify in Tally settings)
 4. Deploy to Timeweb static / GitHub Pages

@@ -20,4 +20,4 @@
 | 3 | [03-vertical-ai-support.md](03-vertical-ai-support.md) | 6/10 | 🟢 frontrunner |
 | 4 | _B2B «работа с самозанятыми»_ (кандидат, вскрыт в A2) | — | ⬜ |
 
-Табло и решения: [../SUMMARY.md](../SUMMARY.md) · Идеи-источник: [../01-niche-shortlist.md](../01-niche-shortlist.md)
+Табло и решения: [../SUMMARY.md](../SUMMARY.md) · Идеи-источник: [../niche-shortlist.md](../niche-shortlist.md)

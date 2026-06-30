@@ -32,7 +32,7 @@
 - **Лекция 6 (инструменты PO):** Вордстат → SimilarWeb → Директ CPC → Mobbin → прототип (Plan A/B)
 - Живой web-research: конкуренты (vc.ru, Habr, otzovik, G2)
 - **Вывод-предупреждение:** глобальные отчёты B2C/mobile → переносим на B2B-web осторожно
-- _(цифры из [winner.md](research/03-winner.md) § Demand, [unit-econ-snapshot.md](research/07-unit-econ.md) § Data sources)_
+- _(цифры из [winner.md](research/winner.md) § Demand, [unit-econ-snapshot.md](research/07-unit-econ.md) § Data sources)_
 
 ## Слайд 4b — Откуда цифры в unit-econ (не из головы)
 
@@ -46,13 +46,13 @@
 
 - 7 идей → scoring (ICE/RICE-подобный: Pain, WTP, RU, Build, Gap, Speed) → top-3
 - top-3 → competitor research → winner
-- _(вставить реальную таблицу из [niche-shortlist.md](research/01-niche-shortlist.md))_
+- _(вставить реальную таблицу из [niche-shortlist.md](research/niche-shortlist.md))_
 
 ## Слайд 6 — Winner (выбранная ниша)
 
 - One-liner: {ICP} теряет {X} из-за {problem} → {product} даёт {result}
 - ICP, ценовая гипотеза, почему она, а не #2
-- _(из [winner.md](research/03-winner.md))_
+- _(из [winner.md](research/winner.md))_
 
 ## Слайд 7 — Конкуренты и наш gap
 
