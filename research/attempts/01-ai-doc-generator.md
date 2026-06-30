@@ -1,9 +1,9 @@
 # Attempt 1 — AI-генератор документов/договоров
 
-> **СТАТУС: ⛔ CLOSED · Verdict 5/10** — ниша занята/зажата (Сбер free снизу + дженерик-AI сбоку). Закрыта 2026-06-25. Подробности ниже. Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: ⛔ CLOSED · Verdict 5/10** — ниша занята/зажата (Сбер free снизу + дженерик-AI сбоку). Закрыта 2026-06-25. Подробности ниже. Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 > **Полный deep-проход** (июнь 2026): 11 web-вызовов — vc.ru, тарифные страницы, a2is/picktech (отзывы), Ведомости/РБК (рынок), DTF, sostav, CNews. Pricing проверен на тарифных страницах (где было доступно). Цитаты дословные.
-> Slug: `ai-doc-generator` · Niche #1 из [niche-shortlist.md](../niche-shortlist.md)
+> Slug: `ai-doc-generator` · Niche #1 из [niche-shortlist.md](../discovery/niche-shortlist.md)
 
 ## 🎯 Preliminary verdict (TL;DR)
 
@@ -76,7 +76,7 @@
 
 ## Traffic (SimilarWeb) — freshdoc.ru
 
-> Заполнить вручную: [06-market-data-grounding.md](../_method/02b-market-data.md) блок 2.
+> Заполнить вручную: 06-market-data-grounding.md блок 2.
 
 | Metric | Value | Date |
 |--------|-------|------|

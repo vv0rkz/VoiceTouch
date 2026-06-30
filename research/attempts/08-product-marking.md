@@ -1,6 +1,6 @@
 # Attempt 8 — Маркировка товаров для малых продавцов (СНГ/РФ)
 
-> **СТАТУС: 🟢 Verdict 7/10 — ПЕРВЫЙ проверенный 7. Demand = ЗАКОН.** Boring-B2B sweep, batch 2. Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: 🟢 Verdict 7/10 — ПЕРВЫЙ проверенный 7. Demand = ЗАКОН.** Boring-B2B sweep, batch 2. Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## 🎯 Verdict (TL;DR)
 

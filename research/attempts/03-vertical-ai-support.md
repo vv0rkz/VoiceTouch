@@ -1,6 +1,6 @@
 # Attempt 3 — AI-поддержка для вертикали
 
-> **СТАТУС: 🟢 Verdict 6/10 — ЛУЧШИЙ из трёх, frontrunner.** Web-deep 2026-06-25 (7 web-вызовов). Бизнес-модель: B2B SaaS — умный AI-ассистент поддержки/записи под конкретную вертикаль (web-виджет + Telegram/WhatsApp). Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: 🟢 Verdict 6/10 — ЛУЧШИЙ из трёх, frontrunner.** Web-deep 2026-06-25 (7 web-вызовов). Бизнес-модель: B2B SaaS — умный AI-ассистент поддержки/записи под конкретную вертикаль (web-виджет + Telegram/WhatsApp). Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## 🎯 Preliminary verdict (TL;DR)
 
@@ -70,11 +70,11 @@
   - **AI-чат-боты для автосервиса:** Chatim, Verter, Twin, Pisoft, YAGLA, FriendAdmin — no-code от 549–3 000 ₽/мес, кастом от 50–150k ₽; есть LLM-«мастер-приёмщик» (диагностика, расчёт, подбор запчастей). Кейс +42% конверсии ([avtoservices.com](https://avtoservices.com/articles/avtoservisam/ii-dlya-avtoservisov-ili-kak-ii-chatboty-prinosyat-zayavki-konsultiruyut-klientov-i-avtomatiziruyut-rabotu-avtoservisov-v-2026-godu/), [vc.ru](https://vc.ru/ai/1605747-zavodite-motory-kak-ii-chat-boty-uskoryayut-avtoservis-i-moiku)).
   - **CRM для автосервиса:** 20+ систем (Мегаплан, STOCRM, AutoCRM, GarageCRM, АвтоДилер, RO App, livesklad…) — несколько рейтингов «лучшая CRM для СТО 2026» ([a2is](https://a2is.ru/catalog/crm-dlya-avtoservisa), [megaplan](https://megaplan.ru/blog/crm/21-crm-sistema-dlya-avtoservisov-i-sto/)).
 
-**Вывод:** автосервис — НЕ пустая вертикаль. Verdict A3 остаётся **6/10** (не вырос). Сужение «найти пустую вертикаль» не работает — см. стратегический вывод в [../SUMMARY.md](../SUMMARY.md).
+**Вывод:** автосервис — НЕ пустая вертикаль. Verdict A3 остаётся **6/10** (не вырос). Сужение «найти пустую вертикаль» не работает — см. стратегический вывод в [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## Demand (Wordstat) / Traffic (SimilarWeb)
 
-> Заполнить вручную: [../_method/02b-market-data.md](../_method/02b-market-data.md). Запросы — под выбранную вертикаль, напр.: «чат-бот для автосервиса», «бот запись СТО», «автоответчик заявки [вертикаль]».
+> Заполнить вручную: ../_method/02b-market-data.md. Запросы — под выбранную вертикаль, напр.: «чат-бот для автосервиса», «бот запись СТО», «автоответчик заявки [вертикаль]».
 
 | Query | Freq/mo | Intent OK? |
 |-------|---------|-----------|

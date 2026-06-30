@@ -8,7 +8,7 @@
 |------|------|
 | [research/README.md](research/README.md) | диплом-исследование: путь, тезис, доказательства, экономика, критерии |
 | [development/README.md](development/README.md) | продукт: спек, стек, релизы, код |
-| [research/SUMMARY.md](research/SUMMARY.md) | журнал всех решений (хронология) |
+| [research/discovery/SUMMARY.md](research/discovery/SUMMARY.md) | журнал всех решений (хронология) |
 
 ## Структура
 
@@ -16,11 +16,11 @@
 NO_NAME_PROJECT/
 ├── README.md                  ← этот файл (карта)
 ├── research/                  ← диплом-исследование
-│   ├── thesis · journey · diploma-criteria · unit-economics   (ядро)
-│   ├── search-brief · sweep-results · winner · niche-shortlist
-│   ├── SUMMARY (журнал) · constraints (стек) · presentation-outline
-│   ├── _method/   (методички ханта: sweep · transplant-hunt · graphical-hunt)
-│   └── attempts/  (журнал-доказательства 01–13)
+│   ├── README.md   (единственный md на уровне research/)
+│   ├── discovery/  (journey · thesis · sweep-results · search-brief · niche-shortlist · SUMMARY)
+│   ├── product/    (winner · unit-economics · constraints · diploma-criteria)
+│   ├── _method/    (sweep · transplant-hunt · graphical-hunt)
+│   └── attempts/   (журнал-доказательства 01–13)
 ├── development/               ← продукт
 │   ├── projects/product/docs/OPS-COPILOT-SPEC.md   (спек)
 │   ├── projects/validation/_template/              (лендинг)
@@ -30,12 +30,12 @@ NO_NAME_PROJECT/
 
 ## Ключевые документы
 
-- [research/journey.md](research/journey.md) — путь идеи (6 разворотов) — слайды 1–2
-- [research/thesis.md](research/thesis.md) — тезис: AI убил defensibility для соло без edge
-- [research/sweep-results.md](research/sweep-results.md) — доказательство (~270 ниш/моделей)
-- [research/diploma-criteria.md](research/diploma-criteria.md) — критерии диплома → карта на продукт
-- [research/unit-economics.md](research/unit-economics.md) — экономика (хрупко, органика-only)
-- [research/winner.md](research/winner.md) · [OPS-COPILOT-SPEC](development/projects/product/docs/OPS-COPILOT-SPEC.md) — продукт + спек
+- [research/discovery/journey.md](research/discovery/journey.md) — путь идеи (6 разворотов) — слайды 1–2
+- [research/discovery/thesis.md](research/discovery/thesis.md) — тезис: AI убил defensibility для соло без edge
+- [research/discovery/sweep-results.md](research/discovery/sweep-results.md) — доказательство (~270 ниш/моделей)
+- [research/product/diploma-criteria.md](research/product/diploma-criteria.md) — критерии диплома → карта на продукт
+- [research/product/unit-economics.md](research/product/unit-economics.md) — экономика (хрупко, органика-only)
+- [research/product/winner.md](research/product/winner.md) · [OPS-COPILOT-SPEC](development/projects/product/docs/OPS-COPILOT-SPEC.md) — продукт + спек
 
 ## Статус и план
 

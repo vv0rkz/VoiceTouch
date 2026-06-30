@@ -1,36 +1,40 @@
-# 🗺 Research — карта и путь
+# 🗺 Research — карта
 
-> Диплом-исследование: путь поиска идеи, тезис, доказательства, экономика, критерии. Хронология решений — в [SUMMARY.md](SUMMARY.md).
+> Диплом-исследование. Документы разнесены по смыслу: **discovery/** (поиск идеи) · **product/** (продукт + экономика) · **_method/** (методички ханта) · **attempts/** (журнал-доказательства).
 
-## Документы (по смыслу)
+## discovery/ — поиск идеи (story + evidence)
 
 | Файл | Что это |
 |------|---------|
-| [journey.md](journey.md) | **Путь идеи — 6 разворотов** (для слайдов 1–2) |
-| [thesis.md](thesis.md) | **Тезис диплома:** AI убил defensibility для соло без edge |
-| [search-brief.md](search-brief.md) | дисквалифицирующий фильтр поиска |
-| [sweep-results.md](sweep-results.md) | **доказательство:** ~270 ниш/моделей, таксономия убийц |
-| [niche-shortlist.md](niche-shortlist.md) | старт пути (первые 7 идей) — историческое |
-| [winner.md](winner.md) | выбранный продукт — **Ops Copilot** |
-| [diploma-criteria.md](diploma-criteria.md) | критерии диплома → карта на продукт |
-| [unit-economics.md](unit-economics.md) | юнит-экономика (вердикт: хрупко, органика-only) |
-| [SUMMARY.md](SUMMARY.md) | журнал всех решений (хронология) |
+| [discovery/journey.md](discovery/journey.md) | **Путь идеи — 6 разворотов** (слайды 1–2) |
+| [discovery/thesis.md](discovery/thesis.md) | **Тезис диплома:** AI убил defensibility для соло без edge |
+| [discovery/sweep-results.md](discovery/sweep-results.md) | **доказательство:** ~270 ниш/моделей, таксономия убийц |
+| [discovery/search-brief.md](discovery/search-brief.md) | дисквалифицирующий фильтр поиска |
+| [discovery/niche-shortlist.md](discovery/niche-shortlist.md) | старт пути (первые 7 идей) — историческое |
+| [discovery/SUMMARY.md](discovery/SUMMARY.md) | журнал всех решений (хронология) |
+
+## product/ — продукт + диплом-deliverables
+
+| Файл | Что это |
+|------|---------|
+| [product/winner.md](product/winner.md) | выбранный продукт — **Ops Copilot** |
+| [product/unit-economics.md](product/unit-economics.md) | юнит-экономика (хрупко, органика-only) |
+| [product/constraints.md](product/constraints.md) | стек (глобал) + форм-фактор |
+| [product/diploma-criteria.md](product/diploma-criteria.md) | критерии диплома → карта на продукт |
 
 ## Папки
 
 ```
 research/
-├── thesis · journey · diploma-criteria · unit-economics  ← диплом-ядро
-├── search-brief · sweep-results · winner                 ← поиск + выбор
-├── niche-shortlist · SUMMARY (журнал)                    ← старт + журнал
-├── constraints.md (стек) · presentation-outline.md       ← стек + слайды
-├── _method/      ← методички ханта: sweep · transplant-hunt · graphical-hunt
-└── attempts/     ← журнал-доказательства: 01–13 досье по нишам
+├── README.md      ← этот файл (единственный md на уровне research/)
+├── discovery/     ← поиск: journey · thesis · sweep-results · search-brief · niche-shortlist · SUMMARY
+├── product/       ← продукт: winner · unit-economics · constraints · diploma-criteria
+├── _method/       ← методички ханта: sweep · transplant-hunt · graphical-hunt
+└── attempts/      ← журнал-доказательства 01–13 (досье по нишам)
 ```
 
-## Текущий статус
+## Статус
 
-- ✅ **Путь пройден:** ~270 ниш/моделей в 2 географиях + трансплант + графика → 0 защищённых ставок → **тезис доказан** (см. [thesis](thesis.md), [journey](journey.md)).
-- ✅ **Продукт выбран:** [Ops Copilot](winner.md) (под цель портфолио + диплom, moat не требуется).
-- ✅ **Экономика посчитана** ([unit-economics](unit-economics.md)): хрупко, сходится только на органике — валидный диплом-вывод.
-- ⬜ **Дальше:** сборка MVP → валидация (custdev+лендинг) → метрики → PMF. Карта продукта: [../development/README.md](../development/README.md) · [../README.md](../README.md).
+- ✅ **Путь пройден:** ~270 ниш/моделей → 0 защищённых ставок → **тезис доказан** ([discovery/thesis.md](discovery/thesis.md), [discovery/journey.md](discovery/journey.md)).
+- ✅ **Продукт выбран:** [Ops Copilot](product/winner.md) · **экономика посчитана** ([product/unit-economics.md](product/unit-economics.md)).
+- ⬜ **Дальше:** сборка MVP → валидация → метрики → PMF. Продукт: [../development/README.md](../development/README.md) · карта: [../README.md](../README.md).

@@ -19,7 +19,7 @@ development/
 ## Спек и стек
 
 - **Спек:** [projects/product/docs/OPS-COPILOT-SPEC.md](projects/product/docs/OPS-COPILOT-SPEC.md)
-- **Стек (глобал):** [../research/constraints.md](../research/constraints.md) — Node/TS · Telegram+Whisper · OpenAI/Claude · GitHub OAuth · Postgres · Fly/Render
+- **Стек (глобал):** [../research/product/constraints.md](../research/product/constraints.md) — Node/TS · Telegram+Whisper · OpenAI/Claude · GitHub OAuth · Postgres · Fly/Render
 
 ## Путь (релизы)
 

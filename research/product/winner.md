@@ -1,6 +1,6 @@
 # Winner / Выбранный продукт — 2026-06-28 · Ops Copilot (DevOps Jarvis)
 
-> ⚠️ **Рамка сменилась.** Это НЕ «защищённый бизнес» (доказано невозможным для edgeless-соло → [thesis.md](thesis.md)). Это **портфолио-продукт для работы**: цель — показать рекрутеру, что автор собирает серьёзный AI-агент end-to-end. «Контестед» здесь не дисквалификатор. Путь к решению → [journey.md](journey.md).
+> ⚠️ **Рамка сменилась.** Это НЕ «защищённый бизнес» (доказано невозможным для edgeless-соло → [thesis.md](../discovery/thesis.md)). Это **портфолио-продукт для работы**: цель — показать рекрутеру, что автор собирает серьёзный AI-агент end-to-end. «Контестед» здесь не дисквалификатор. Путь к решению → [journey.md](../discovery/journey.md).
 
 ## One-liner
 
@@ -40,4 +40,4 @@ Tool-calling / агент-оркестрация · интеграция Docker/
 
 ## Следующий шаг
 
-Полный спек: архитектура (голос→intent→tool-call→ответ) · список инструментов · guardrails · объём MVP по шагам → сборка. Демо-спек оценщика ([development/projects/product/docs/DEMO-SPEC.md](development/projects/product/docs/DEMO-SPEC.md)) — устарел (был под прошлый кандидат), заменяется спеком Ops Copilot.
+Полный спек продукта → [OPS-COPILOT-SPEC.md](../../development/projects/product/docs/OPS-COPILOT-SPEC.md) (user stories / features / releases / guardrails). Дальше — сборка R0→R1.

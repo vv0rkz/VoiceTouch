@@ -1,6 +1,6 @@
 # Attempt 4 — Co-pilot операций селлера WB/Ozon (moat-first)
 
-> **СТАТУС: ⛔ CLOSED · Verdict 4/10.** Web-deep 2026-06-25 (4 web-вызова). Проверял через фильтр защищённости — **moat не подтвердился.** Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: ⛔ CLOSED · Verdict 4/10.** Web-deep 2026-06-25 (4 web-вызова). Проверял через фильтр защищённости — **moat не подтвердился.** Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## 🎯 Verdict (TL;DR)
 

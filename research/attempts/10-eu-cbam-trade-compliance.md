@@ -1,6 +1,6 @@
 # Attempt 10 — EU CBAM / AI Act / trade-compliance (свежие регуляции)
 
-> **СТАТУС: 🟡 Verdict 4–5/10.** Кластер свежих обязательных EU/trade-регуляций. Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: 🟡 Verdict 4–5/10.** Кластер свежих обязательных EU/trade-регуляций. Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## Что проверял
 

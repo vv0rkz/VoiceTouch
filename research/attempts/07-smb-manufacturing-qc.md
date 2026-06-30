@@ -1,6 +1,6 @@
 # Attempt 7 — SMB контроль качества / инспекции (CAPA/NCR)
 
-> **СТАТУС: 🟡 Verdict 6/10 — НЕ дотягивает до 7-8 (честно).** Boring-B2B sweep. Табло: [../SUMMARY.md](../SUMMARY.md).
+> **СТАТУС: 🟡 Verdict 6/10 — НЕ дотягивает до 7-8 (честно).** Boring-B2B sweep. Табло: [../discovery/SUMMARY.md](../discovery/SUMMARY.md).
 
 ## Что проверял
 
