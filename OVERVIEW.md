@@ -47,4 +47,4 @@
 3. **Метрики → вывод PMF** (наличие/отсутствие — оба валидны).
 4. **Текст ВКР** — собрать главы из research/ (≥20 источников уже копятся).
 
-> Git инициализирован; история восстановима. Методички ханта — [research/_method/](research/_method/) (sweep · 04-transplant · 05-graphical).
+> Git инициализирован; история восстановима. Методички ханта — [research/_method/](research/_method/) (sweep · transplant-hunt · graphical-hunt).

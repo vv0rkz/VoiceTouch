@@ -20,9 +20,9 @@
 
 ```
 research/
-├── thesis · journey · 11-criteria · 12-economics   ← диплом-ядро
-├── search-brief · sweep-results · winner        ← поиск + выбор
-├── niche-shortlist · SUMMARY                           ← старт + журнал
+├── thesis · journey · diploma-criteria · unit-economics  ← диплом-ядро
+├── search-brief · sweep-results · winner                 ← поиск + выбор
+├── niche-shortlist · SUMMARY                             ← старт + журнал
 ├── _method/      ← методички автономного ханта
 │   ├── sweep.md          (свип ниш: СНГ + глобал)
 │   ├── transplant-hunt.md (Запад→CIS трансплант)
@@ -35,5 +35,5 @@ research/
 
 - ✅ **Путь пройден:** ~270 ниш/моделей в 2 географиях + трансплант + графика → 0 защищённых ставок → **тезис доказан** (см. [thesis](thesis.md), [journey](journey.md)).
 - ✅ **Продукт выбран:** [Ops Copilot](winner.md) (под цель портфолио + диплom, moat не требуется).
-- ✅ **Экономика посчитана** ([12](unit-economics.md)): хрупко, сходится только на органике — валидный диплом-вывод.
+- ✅ **Экономика посчитана** ([unit-economics](unit-economics.md)): хрупко, сходится только на органике — валидный диплом-вывод.
 - ⬜ **Дальше:** сборка MVP → валидация (custdev+лендинг) → метрики → PMF. Карта продукта: [../development/README.md](../development/README.md) · [../OVERVIEW.md](../OVERVIEW.md).
