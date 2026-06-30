@@ -1,58 +1,39 @@
 # 🗺 Research — карта и путь
 
-> Единая точка входа в research-фазу (Неделя 1). **Номера = порядок действий.** Идёшь сверху вниз.
-> Метод (промпты, гайды) — в [`_method/`](_method/). Результаты — пронумерованные файлы здесь.
+> Диплом-исследование: путь поиска идеи, тезис, доказательства, экономика, критерии. Хронология решений — в [SUMMARY.md](SUMMARY.md).
 
-## Как читать значки
+## Документы (по смыслу)
 
-- 🤖 **Claude** делает (промпт из `_method/` → вставляешь ответ в numbered-файл)
-- 🧑 **Ты** делаешь руками (браузер, выбор, сбор данных)
-- ✅ готово · 🔄 в процессе · ⬜ не начато · ⚠️ есть риск/решение
+| Файл | Что это |
+|------|---------|
+| [10-journey.md](10-journey.md) | **Путь идеи — 6 разворотов** (для слайдов 1–2) |
+| [09-thesis.md](09-thesis.md) | **Тезис диплома:** AI убил defensibility для соло без edge |
+| [02-search-brief.md](02-search-brief.md) | дисквалифицирующий фильтр поиска |
+| [02a-sweep-results.md](02a-sweep-results.md) | **доказательство:** ~270 ниш/моделей, таксономия убийц |
+| [01-niche-shortlist.md](01-niche-shortlist.md) | старт пути (первые 7 идей) — историческое |
+| [03-winner.md](03-winner.md) | выбранный продукт — **Ops Copilot** |
+| [11-diploma-criteria-map.md](11-diploma-criteria-map.md) | критерии диплома → карта на продукт |
+| [12-unit-economics.md](12-unit-economics.md) | юнит-экономика (вердикт: хрупко, органика-only) |
+| [SUMMARY.md](SUMMARY.md) | журнал всех решений (хронология) |
 
----
-
-## Путь (Неделя 1)
-
-| № | Шаг | Кто | Метод (как) | Результат (куда) | Статус |
-|---|-----|-----|-------------|------------------|--------|
-| **00** | Как работать | 🧑 | [_method/00-how-to.md](_method/00-how-to.md) | — | ✅ |
-| **01** | 7 идей + scoring | 🤖 | [_method/01-niche.md](_method/01-niche.md) | [01-niche-shortlist.md](01-niche-shortlist.md) | ✅ |
-| **02** | 🔁 **Попытки** в нишу (конкуренты+спрос→verdict), **до 5** | 🤖+🧑 | [_method/02a-competitors.md](_method/02a-competitors.md) · [02b-market-data.md](_method/02b-market-data.md) | [attempts/](attempts/) | 🔁 4 done · A3 best (6/10) |
-| **03** | Выбор winner | 🧑 | — (решает человек) | [03-winner.md](03-winner.md) | ⬜ |
-| **04** | Landing brief | 🤖 | [_method/04-landing-brief.md](_method/04-landing-brief.md) | [04-landing-brief.md](04-landing-brief.md) | ⬜ |
-| **05** | Каналы + outreach | 🤖 | [_method/05-channels.md](_method/05-channels.md) | [05-channels.md](05-channels.md) | ⬜ |
-| **06** | Tech stack | 🤖 | [_method/06-stack-map.md](_method/06-stack-map.md) | [06-stack-map.md](06-stack-map.md) | ⬜ |
-| **07** | Unit-экономика | 🧑+🤖 | [_method/02b-market-data.md](_method/02b-market-data.md) бл.3 | [07-unit-econ.md](07-unit-econ.md) | ⬜ |
-| **08** | Go/no-go gate | 🧑 | — | [08-experiment-log.md](08-experiment-log.md) | ⬜ |
-
-➡️ **Что дальше:** A3 `vertical-ai-support` — **frontrunner 6/10** (лучший WTP+Build, ломает паттерн «free Сбер»). Чтобы дотянуть до winner: **сузить вертикаль** (не клиники/школы — заняты) + **Вордстат** на спрос. Табло: [SUMMARY.md](SUMMARY.md).
-
----
-
-## Где что лежит
+## Папки
 
 ```
 research/
-├── README.md            ← этот файл (карта)
-├── SUMMARY.md           ← сравнение ниш + решения
-├── _method/             ← КАК делать (промпты + гайды, не меняется)
-│   ├── 00-how-to.md
-│   ├── 01-niche.md           02a-competitors.md   02b-market-data.md
-│   ├── 04-landing-brief.md   05-channels.md       06-stack-map.md
-│   ├── governance.md         ← лимиты / выбор модели / цитаты
-│   ├── claude-project.md     prompts-index.md
-├── 01-niche-shortlist.md     ← результаты (нумерованы по шагам)
-├── attempts/           ← 🔁 попытки в нишу (до 5), по файлу-досье
-│   ├── 01-ai-doc-generator.md   (⛔ CLOSED 5/10)
-│   ├── 02-samozanyatye.md       03-vertical-ai-support.md  (⬜ ждут)
-├── 03-winner.md … 08-experiment-log.md
-└── constraints/         ← РФ-правила (ru-vpn, tech-stack, form-factor)
+├── 09-thesis · 10-journey · 11-criteria · 12-economics   ← диплом-ядро
+├── 02-search-brief · 02a-sweep-results · 03-winner        ← поиск + выбор
+├── 01-niche-shortlist · SUMMARY                           ← старт + журнал
+├── _method/      ← методички автономного ханта
+│   ├── 03-sweep.md          (свип ниш: СНГ + глобал)
+│   ├── 04-transplant-hunt.md (Запад→CIS трансплант)
+│   └── 05-graphical-hunt.md  (графические AI-продукты)
+├── attempts/     ← журнал-доказательства: 01–13 досье по нишам
+└── constraints/  ← tech-stack (глобал) · form-factor · ru-vpn (устар.)
 ```
 
 ## Текущий статус
 
-- ✅ **01** niche-shortlist готов (7 идей, top-3: ai-doc-generator, samozanyatye, vertical-ai)
-- 🔁 **02 attempts: 6 пройдено.** Лучшие: A5 6.5/10 🔒 (AI-продюсер курсов), A3 6/10 (vertical AI-support), **A6 5/10 ⚠️** (переоценён 7→5: GetCourse уже платит авторам КЗ в тенге, moat не держится). A1/A2/A4 4–5/10.
-- 🔑 **Итог:** сильного moat соло не нашлось за 6 попыток. Развилка: (A) принять «modest-moat, win on execution» (A5±A6, строить на готовом стеке) или (B) продолжить охоту (диминишинг). См. [SUMMARY.md](SUMMARY.md).
-
-Соседняя фаза (после winner): [../development/README.md](../development/README.md) · Календарь: [../SPRINT.md](../SPRINT.md) · Общая карта: [../OVERVIEW.md](../OVERVIEW.md)
+- ✅ **Путь пройден:** ~270 ниш/моделей в 2 географиях + трансплант + графика → 0 защищённых ставок → **тезис доказан** (см. [09-thesis](09-thesis.md), [10-journey](10-journey.md)).
+- ✅ **Продукт выбран:** [Ops Copilot](03-winner.md) (под цель портфолио + диплom, moat не требуется).
+- ✅ **Экономика посчитана** ([12](12-unit-economics.md)): хрупко, сходится только на органике — валидный диплом-вывод.
+- ⬜ **Дальше:** сборка MVP → валидация (custdev+лендинг) → метрики → PMF. Карта продукта: [../development/README.md](../development/README.md) · [../OVERVIEW.md](../OVERVIEW.md).
