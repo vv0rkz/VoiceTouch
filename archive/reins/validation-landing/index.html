@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reins — fix prod from your phone, no SSH</title>
+  <meta name="description" content="For small DevOps/dev teams (2–15 eng) on Docker: ask what's wrong, get why it broke, fix it safely — from Telegram, text (or voice)." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] },
+          colors: {
+            brand: { DEFAULT: '#171717', muted: '#737373' }
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Yandex.Metrika: 73 SHOULD (course checkbox) — replace METRIKA_ID or leave empty -->
+  <!--
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(METRIKA_ID, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+  </script>
+  -->
+  <!-- TODO: add plausible/PostHog or GA4 snippet here — real analytics for the global audience -->
+  <script src="utm.js" defer></script>
+</head>
+<body class="bg-neutral-50 text-brand antialiased">
+  <header class="mx-auto max-w-3xl px-6 py-8">
+    <p class="text-sm font-medium text-brand-muted">Reins</p>
+    <a href="ru/index.html" class="mt-1 inline-block text-xs text-brand-muted underline">RU версия</a>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight text-balance">
+      Fix prod and red pipelines straight from Telegram
+    </h1>
+    <p class="mt-4 text-lg text-brand-muted">For dev/DevOps teams of 2–15 on Docker: ask by text (or voice), get why it broke, act safely — no SSH, no ten tabs.</p>
+    <a href="#lead" class="mt-8 inline-block rounded-full bg-brand px-6 py-3 text-sm font-medium text-white">
+      Request early access
+    </a>
+  </header>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Sound familiar?</h2>
+    <ul class="mt-6 space-y-4 text-brand-muted">
+      <li>• Prod's down and you're away from your laptop — SSH from your phone isn't really an option.</li>
+      <li>• A deploy failed — 20 minutes digging through GitHub Actions logs just to find why.</li>
+      <li>• Docker logs, Grafana, GitHub Actions — a dozen tabs, zero conversation.</li>
+    </ul>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">How it works</h2>
+    <ol class="mt-6 space-y-4 list-decimal list-inside text-brand-muted">
+      <li>Ask in Telegram — text (or voice) — "what's up with prod?", "why did the deploy fail?"</li>
+      <li>Reins calls Docker + GitHub Actions for you (LLM function-calling), reads the logs.</li>
+      <li>Get a plain-language answer — and if needed, a safe action (restart / rerun) with a confirm step.</li>
+    </ol>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Pricing</h2>
+    <p class="mt-4 text-3xl font-semibold">$19<span class="text-lg font-normal text-brand-muted">/seat/mo (Cloud)</span></p>
+    <p class="mt-2 text-sm text-brand-muted">Free self-host is always available — Cloud is for teams who don't want to run it themselves. Early access — pricing may change (fake door).</p>
+  </section>
+
+  <section id="lead" class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Request early access</h2>
+    <p class="mt-2 text-sm text-brand-muted">Email + GitHub/Telegram handle — we'll reach out within a day</p>
+
+    <!-- 96 MUST: Tally embed — replace TALLY_FORM_ID -->
+    <!-- Get embed from tally.so → Share → Embed -->
+    <div class="mt-8 min-h-[280px] rounded-xl border border-dashed border-neutral-300 bg-white p-8 flex items-center justify-center text-center text-sm text-brand-muted">
+      <div>
+        <p class="font-medium">Tally form embed</p>
+        <p class="mt-2">Replace with:<br><code>&lt;iframe data-tally-src="https://tally.so/r/{ID}" ...&gt;</code></p>
+        <p class="mt-4">Or use <code>script.js</code> fetch to Formspree / Next API</p>
+      </div>
+    </div>
+
+    <!-- Example Tally embed (uncomment and set ID):
+    <iframe data-tally-src="https://tally.so/r/XXXXXX" width="100%" height="400" frameborder="0" marginheight="0" marginwidth="0" title="Lead form"></iframe>
+    <script async src="https://tally.so/widgets/embed.js"></script>
+    -->
+  </section>
+
+  <footer class="mx-auto max-w-3xl px-6 py-8 border-t border-neutral-200 text-xs text-brand-muted">
+    <p>Reins · 2026</p>
+    <p class="mt-2">By submitting this form you agree to be contacted about your request. This site uses analytics cookies.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

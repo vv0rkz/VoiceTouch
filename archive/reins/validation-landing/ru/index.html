@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reins — почини прод с телефона, без SSH</title>
+  <meta name="description" content="Для DevOps/dev-команд (2–15 чел) на Docker: спроси, узнай почему упало, почини безопасно — прямо из Telegram, текстом (или голосом)." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['system-ui', 'Segoe UI', 'Roboto', 'sans-serif'] },
+          colors: {
+            brand: { DEFAULT: '#171717', muted: '#737373' }
+          }
+        }
+      }
+    };
+  </script>
+  <!-- Yandex.Metrika: 73 SHOULD (галочка курса) — заменить METRIKA_ID или оставить пустым -->
+  <!--
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+    ym(METRIKA_ID, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+  </script>
+  -->
+  <script src="utm.js" defer></script>
+</head>
+<body class="bg-neutral-50 text-brand antialiased">
+  <header class="mx-auto max-w-3xl px-6 py-8">
+    <p class="text-sm font-medium text-brand-muted">Reins</p>
+    <a href="../index.html" class="mt-1 inline-block text-xs text-brand-muted underline">EN version</a>
+    <h1 class="mt-4 text-4xl font-semibold tracking-tight text-balance">
+      Разрули прод и упавшие пайплайны прямо из Telegram
+    </h1>
+    <p class="mt-4 text-lg text-brand-muted">Для DevOps/dev-команд 2–15 человек на Docker: спроси текстом (или голосом), узнай почему упало, почини безопасно — без SSH и десятка вкладок.</p>
+    <a href="#lead" class="mt-8 inline-block rounded-full bg-brand px-6 py-3 text-sm font-medium text-white">
+      Запросить ранний доступ
+    </a>
+  </header>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Знакомо?</h2>
+    <ul class="mt-6 space-y-4 text-brand-muted">
+      <li>• Прод упал, а ты без ноута — SSH с телефона так себе вариант.</li>
+      <li>• Деплой упал — 20 минут копаешься в логах GitHub Actions, чтобы понять почему.</li>
+      <li>• Docker-логи, Grafana, GitHub Actions — десяток вкладок, ни одного разговора.</li>
+    </ul>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Как это работает</h2>
+    <ol class="mt-6 space-y-4 list-decimal list-inside text-brand-muted">
+      <li>Спроси в Telegram — текстом (или голосом) — «что с продом?», «почему упал деплой?»</li>
+      <li>Reins сам дёргает Docker и GitHub Actions через LLM, разбирает логи.</li>
+      <li>Получи простой ответ — и если нужно, безопасное действие (restart/rerun) с подтверждением.</li>
+    </ol>
+  </section>
+
+  <section class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Цена</h2>
+    <p class="mt-4 text-3xl font-semibold">$19<span class="text-lg font-normal text-brand-muted">/место в мес (Cloud)</span></p>
+    <p class="mt-2 text-sm text-brand-muted">Free self-host доступен всегда — Cloud для тех, кто не хочет разворачивать сам. Оплата картой (Stripe), работает из Казахстана/Узбекистана. Ранний доступ — цена может измениться (fake door).</p>
+  </section>
+
+  <section id="lead" class="mx-auto max-w-3xl px-6 py-12 border-t border-neutral-200">
+    <h2 class="text-xl font-semibold">Оставить заявку</h2>
+    <p class="mt-2 text-sm text-brand-muted">Email + Telegram/GitHub — ответим в течение 1 рабочего дня</p>
+
+    <!-- 96 MUST: Tally embed — заменить TALLY_FORM_ID -->
+    <div class="mt-8 min-h-[280px] rounded-xl border border-dashed border-neutral-300 bg-white p-8 flex items-center justify-center text-center text-sm text-brand-muted">
+      <div>
+        <p class="font-medium">Tally form embed</p>
+        <p class="mt-2">Заменить на:<br><code>&lt;iframe data-tally-src="https://tally.so/r/{ID}" ...&gt;</code></p>
+        <p class="mt-4">Или через <code>script.js</code> на Formspree / Next API</p>
+      </div>
+    </div>
+
+    <!-- Пример Tally embed (раскомментировать и подставить ID):
+    <iframe data-tally-src="https://tally.so/r/XXXXXX" width="100%" height="400" frameborder="0" marginheight="0" marginwidth="0" title="Lead form"></iframe>
+    <script async src="https://tally.so/widgets/embed.js"></script>
+    -->
+  </section>
+
+  <footer class="mx-auto max-w-3xl px-6 py-8 border-t border-neutral-200 text-xs text-brand-muted">
+    <p>Reins · 2026</p>
+    <p class="mt-2">Отправляя форму, вы соглашаетесь на обработку контактов для связи по заявке. Сайт использует аналитические cookies.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
