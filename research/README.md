@@ -1,40 +1,36 @@
 # 🗺 Research — карта
 
-> Диплом-исследование. Документы разнесены по смыслу: **discovery/** (поиск идеи) · **product/** (продукт + экономика) · **_method/** (методички ханта) · **attempts/** (журнал-доказательства).
+> Диплом-исследование. **Активный продукт — [VoiceTouch](product/voicetouch.md)** (Android, голосовое управление, офлайн, RU). Здесь — только продуктовые доки VoiceTouch. Прежнее исследование (поиск ниши, попытки, методички ханта) и прежний продукт-кандидат Reins перенесены в **[../archive/](../archive/README.md)**.
 
-## discovery/ — поиск идеи (story + evidence)
-
-| Файл | Что это |
-|------|---------|
-| [discovery/journey.md](discovery/journey.md) | **Путь идеи — 6 разворотов** (слайды 1–2) |
-| [discovery/thesis.md](discovery/thesis.md) | **Тезис диплома:** AI убил defensibility для соло без edge |
-| [discovery/sweep-results.md](discovery/sweep-results.md) | **доказательство:** ~270 ниш/моделей, таксономия убийц |
-| [discovery/search-brief.md](discovery/search-brief.md) | дисквалифицирующий фильтр поиска |
-| [discovery/niche-shortlist.md](discovery/niche-shortlist.md) | старт пути (первые 7 идей) — историческое |
-| [discovery/SUMMARY.md](discovery/SUMMARY.md) | журнал всех решений (хронология) |
-
-## product/ — продукт + диплом-deliverables
+## product/ — VoiceTouch
 
 | Файл | Что это |
 |------|---------|
-| [product/winner.md](product/winner.md) | выбранный продукт — **Ops Copilot** |
-| [product/unit-economics.md](product/unit-economics.md) | юнит-экономика (хрупко, органика-only) |
-| [product/constraints.md](product/constraints.md) | стек (глобал) + форм-фактор |
-| [product/diploma-criteria.md](product/diploma-criteria.md) | критерии диплома → карта на продукт |
+| [product/voicetouch.md](product/voicetouch.md) | **Продукт: VoiceTouch** — one-liner, сегмент, moat-гипотеза, команда, риски |
+| [product/market.md](product/market.md) | рынок (TAM/SAM/SOM) + конкуренты (матрица 5 осей) + ReviewInsight + УТП |
+| [product/unit-economics.md](product/unit-economics.md) | юнит-экономика (trial→подписка, LTV/CAC ≈3,6, 3 сценария, честный вывод) |
+| [product/constraints.md](product/constraints.md) | стек (Android · on-device AI · Accessibility Service · RuStore/Play) |
+| [product/diploma-criteria.md](product/diploma-criteria.md) | критерии диплома → карта на VoiceTouch |
+| [product/course-requirements.md](product/course-requirements.md) | требования курсов (no-code / unit-economics) → VoiceTouch |
 
 ## Папки
 
 ```
 research/
-├── README.md      ← этот файл (единственный md на уровне research/)
-├── discovery/     ← поиск: journey · thesis · sweep-results · search-brief · niche-shortlist · SUMMARY
-├── product/       ← продукт: winner · unit-economics · constraints · diploma-criteria
-├── _method/       ← методички ханта: sweep · transplant-hunt · graphical-hunt
-└── attempts/      ← журнал-доказательства 01–13 (досье по нишам)
+├── README.md      ← этот файл
+└── product/       ← VoiceTouch: voicetouch · market · unit-economics · constraints · diploma-criteria · course-requirements
 ```
+
+## Прежнее исследование → архив
+
+Весь прежний поиск ниши и продукт-кандидат Reins — в [../archive/](../archive/README.md):
+- `archive/discovery/` — путь поиска (journey · thesis · sweep-results · SUMMARY) + эвалы направлений
+- `archive/attempts/` — журнал-досье по 13 нишам (01–13)
+- `archive/_method/` — методички ханта (sweep · transplant-hunt · **mom-test** — переиспользуется в VoiceTouch-custdev)
+- `archive/reins/` — прежний продукт-кандидат Reins (полный комплект доков)
 
 ## Статус
 
-- ✅ **Путь пройден:** ~270 ниш/моделей → 0 защищённых ставок → **тезис доказан** ([discovery/thesis.md](discovery/thesis.md), [discovery/journey.md](discovery/journey.md)).
-- ✅ **Продукт выбран:** [Ops Copilot](product/winner.md) · **экономика посчитана** ([product/unit-economics.md](product/unit-economics.md)).
-- ⬜ **Дальше:** сборка MVP → валидация → метрики → PMF. Продукт: [../development/README.md](../development/README.md) · карта: [../README.md](../README.md).
+- ✅ **Продукт выбран и исследован:** [VoiceTouch](product/voicetouch.md) · рынок + конкуренты + экономика посчитаны.
+- ✅ **Custdev проведён** (5–6 интервью, H1–H4/H6 подтв.) → [../development/notes/custdev-log.md](../development/notes/custdev-log.md).
+- ⬜ **Дальше:** трафик на лендинг → WTP → пилот → метрики → PMF. Продукт/сборка: [../development/README.md](../development/README.md) · карта: [../README.md](../README.md).
