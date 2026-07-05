@@ -1,0 +1,86 @@
+<resources>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_skip">Пропустить</string>
+    <string name="onboarding_continue">Продолжить</string>
+    <string name="onboarding_finish">Готово</string>
+    <string name="onboarding_get_started">Начать</string>
+
+    <string name="onboarding_welcome_title">Голосовой агент для Android</string>
+    <string name="onboarding_welcome_title_new">Свобода говорить. Свобода управлять.</string>
+    <string name="onboarding_welcome_subtitle">Управляй любыми приложениями голосом. Полностью оффлайн и приватно.</string>
+    <string name="onboarding_phrase_open_youtube">Открой YouTube</string>
+    <string name="onboarding_phrase_go_back">Нажми назад</string>
+    <string name="onboarding_phrase_scroll_down">Прокрути вниз</string>
+    <string name="onboarding_feature_speak_title">Говорите свободно</string>
+    <string name="onboarding_feature_speak_desc">Без команд вроде «tap 7» — просто скажите, что нужно.</string>
+    <string name="onboarding_feature_act_title">Делает за вас</string>
+    <string name="onboarding_feature_act_desc">Сам находит нужные кнопки и выполняет действия.</string>
+    <string name="onboarding_feature_offline_title">Работает оффлайн</string>
+    <string name="onboarding_feature_offline_desc">Ваш голос остается у вас.</string>
+    <string name="onboarding_feature_independence_title">Дает независимость</string>
+    <string name="onboarding_feature_independence_desc">Телефон снова под вашим контролем.</string>
+
+    <string name="onboarding_language_title">Выбери язык</string>
+    <string name="onboarding_language_subtitle">Используется для распознавания голоса, промптов и интерфейса.</string>
+    <string name="onboarding_language_ru">Русский</string>
+    <string name="onboarding_language_ru_code">РУС</string>
+    <string name="onboarding_language_en">English</string>
+    <string name="onboarding_language_en_code">ENG</string>
+
+    <string name="onboarding_permissions_title">Нужны разрешения</string>
+    <string name="onboarding_permissions_subtitle">Чтобы слышать тебя и показывать статус.</string>
+    <string name="onboarding_mic_title">Микрофон</string>
+    <string name="onboarding_mic_supporting">Распознавание голоса</string>
+    <string name="onboarding_notif_title">Уведомления</string>
+    <string name="onboarding_notif_supporting">Показывать статус сервиса</string>
+    <string name="onboarding_granted">Разрешено</string>
+    <string name="onboarding_request">Запросить</string>
+    <string name="onboarding_permission_hint">Можно изменить позже в настройках системы.</string>
+
+    <string name="onboarding_accessibility_title">Включи Accessibility</string>
+    <string name="onboarding_accessibility_subtitle">Агент управляет другими приложениями через системный сервис Accessibility - как TalkBack. Без этого он не сможет нажимать кнопки за тебя.</string>
+    <string name="onboarding_accessibility_disabled_title">Сейчас выключен</string>
+    <string name="onboarding_accessibility_disabled_description">Нажми ниже, найди VoiceAgent в списке и включи его.</string>
+    <string name="onboarding_accessibility_instruction_1">Открой настройки Accessibility</string>
+    <string name="onboarding_accessibility_instruction_2">Найди VoiceAgent в списке установленных сервисов</string>
+    <string name="onboarding_accessibility_instruction_3">Включи переключатель и подтверди</string>
+    <string name="onboarding_accessibility_enabled_title">Accessibility включен</string>
+    <string name="onboarding_accessibility_enabled_subtitle">Все готово, идем дальше.</string>
+    <string name="onboarding_open_settings">Открыть настройки</string>
+
+    <string name="onboarding_models_title">Загрузи модели</string>
+    <string name="onboarding_models_subtitle">FunctionGemma для быстрых команд, Gemma 4 для сложных. Для продолжения скачай хотя бы одну модель.</string>
+    <string name="onboarding_model_size_mb">%1$d МБ</string>
+    <string name="onboarding_download">Скачать</string>
+    <string name="onboarding_cancel">Отмена</string>
+    <string name="onboarding_ready">Готово</string>
+    <string name="onboarding_retry">Повторить</string>
+    <string name="onboarding_progress_percent">%1$d%%</string>
+
+    <string name="onboarding_try_title">Попробуй прямо сейчас</string>
+    <string name="onboarding_try_subtitle">Скажи фразу ниже. VoiceAgent распознает ее, составит план и откроет приложение Часы.</string>
+    <string name="onboarding_try_quote">«Открой часы»</string>
+    <string name="onboarding_try_tap">Нажми, чтобы выполнить</string>
+    <string name="onboarding_try_speak_hint">Нажми на карточку и скажи эту фразу</string>
+    <string name="onboarding_run_text_fallback">Запустить пример текстом</string>
+    <string name="onboarding_skip_test">Пропустить тест</string>
+    <string name="onboarding_listening">Слушаю...</string>
+    <string name="onboarding_planning">Составляю план...</string>
+    <string name="onboarding_executing">Выполняю...</string>
+    <string name="onboarding_heard_partial">Слышу</string>
+    <string name="onboarding_heard_final">Распознано</string>
+    <string name="onboarding_running">Выполняю...</string>
+    <string name="onboarding_success_title">Сработало!</string>
+    <string name="onboarding_success_description">Часы должны были открыться. Если да - все готово.</string>
+    <string name="onboarding_failed_title">Не получилось</string>
+    <string name="onboarding_try_again">Повторить</string>
+    <string name="onboarding_no_models_title">Нет загруженных моделей</string>
+    <string name="onboarding_no_models_description">Вернись назад и скачай хотя бы FunctionGemma.</string>
+    <string name="onboarding_no_mic_title">Микрофон недоступен</string>
+    <string name="onboarding_no_mic_description">Разреши доступ к микрофону, чтобы попробовать голос, или запусти пример текстом.</string>
+    <string name="onboarding_no_accessibility_title">Accessibility выключен</string>
+    <string name="onboarding_no_accessibility_description">Вернись назад и включи Accessibility для VoiceAgent.</string>
+    <string name="onboarding_go_back">Вернуться</string>
+    <string name="onboarding_try_command_ru">Открой часы</string>
+    <string name="onboarding_try_command_en">Open Clock</string>
+</resources>

@@ -1,0 +1,11 @@
+- [ ] `./gradlew assembleDebug` проходит
+- [ ] Приложение ставится на API 34+ устройство
+- [ ] При первом запуске запрашивается RECORD_AUDIO
+- [ ] Dashboard показывает Idle
+- [ ] Без Accessibility — красный баннер
+- [ ] Без моделей — жёлтый баннер
+- [ ] Settings -> downloader качает FunctionGemma с прогрессом (проверь с моком через локальный URL)
+- [ ] Playground -> "Открой камеру" -> срабатывает
+- [ ] Playground -> "Открой камеру и сфотографируй" -> роутер переключается на Agentic
+- [ ] Переключение языка в Settings -> UI меняется + при Старте recognizer использует выбранный язык
+- [ ] Переключение preferredRouterMode -> на Dashboard badge меняется

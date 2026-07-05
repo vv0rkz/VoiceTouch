@@ -1,0 +1,55 @@
+Задача — переделать UI приложения VoiceAgent. Доменный слой, LLM-провайдеры, ASR, AccessibilityService и сервисы — НЕ ТРОГАЙ. Только :core:ui, :feature:dashboard, :feature:playground, :feature:settings, новый :feature:onboarding, и NavHost в :app.
+
+Визуальный язык — современный минимализм в духе Linear / Arc / Things 3, но технически на Material 3:
+— Много воздуха. Padding секций — 24dp, между блоками — 32dp, между группами — 48dp.
+— Крупная типографика. Заголовки экранов — displayMedium (36sp). Заголовки секций — titleLarge (22sp). Body — bodyLarge (17sp). Captions — labelMedium (13sp).
+— Минимум chroma. Один тёплый акцентный цвет. Всё остальное — neutral-серые.
+— Нулевой elevation на карточках. Разделение через `surfaceContainer` / `surfaceContainerHighest` или тонкую линию `outlineVariant`.
+— Скруглённые, но не пухлые радиусы: карточки 16dp, кнопки 20dp, chips 12dp, FAB 24dp.
+— Никаких градиентов, никаких теней на карточках, никаких жирных border'ов.
+— Переходы — не декоративные. tween 200–300ms, spring() для появления элементов, crossfade для смены контента.
+
+Accessibility (a11y) — первый класс:
+— Touch targets ≥ 56dp везде, для основных CTA ≥ 72dp.
+— Контраст ≥ 4.5:1 для текста, 3:1 для крупного.
+— Каждая иконка — с contentDescription или explicitly marked decorative.
+— Состояния — через Modifier.semantics { stateDescription = ... }.
+— Поддержка system font scale до 200% без поломок.
+— TalkBack-friendly: heading() для заголовков, liveRegion для изменяющихся статусов.
+
+Запрет:
+— Никаких литералов-строк в Composable. Всё через stringResource.
+— Никаких `!!`, `var` в Composable state без remember, эмодзи в UI (кроме specific cases вроде confetti).
+— Никаких внешних библиотек на онбординг (coil опционально для картинок, lottie не нужен).
+
+Ты разрабатываешь Android-приложение VoiceAgent — голосовой агент, который управляет другими Android-приложениями через AccessibilityService на базе on-device LLM.
+
+Цель: полностью оффлайн, приватно, на русском и английском. Целевая аудитория — в том числе люди с ограничениями подвижности, поэтому UI крупный, контрастный, с поддержкой TalkBack; голосовое управление — первичный сценарий.
+
+Архитектура:
+— Clean Architecture + многомодульность.
+— MVI только в UI-слое. Reducer'ы — чистые функции без side-effects.
+— Use-case'ы — оркестраторы с инжектированными портами, всё внешнее — через интерфейсы.
+— Side effects изолированы в адаптерах (accessibility-сервис, LLM-провайдеры, ASR-движок, сеть).
+— Kotlin 2.0+, Compose-only. Никаких XML-layout'ов.
+— min SDK 29, target SDK 35, JDK 17.
+— DI: Hilt. Асинхронность: Coroutines + Flow.
+— Локализация с первого дня: `values/` (en) и `values-ru/`.
+
+Функциональный стиль (без библиотек типа Arrow):
+— `sealed interface` для Result/состояний вместо throw.
+— `val` и `data class copy` по умолчанию, `var` только если крайне нужно.
+— Короткие, однозначные функции с expression body.
+— Extension-функции для маппинга между слоями.
+— Fakes вместо моков в тестах (реализации портов с предсказуемым поведением).
+
+Контракты:
+— Модель LLM, ASR, TTS, AccessibilityExecutor — всё за интерфейсами. Любой из них можно заменить без переписывания use-case'ов.
+— `AppLanguage` — первоклассный параметр во всех доменных интерфейсах.
+— Никаких `!!`. Только `?:` или sealed-Result.
+— Нигде не использовать println — только Timber.
+
+Проверки:
+— explicit API mode для :core:domain (отсутствие android-импортов — обязательно).
+— ktlint-совместимость через Spotless.
+— Юнит-тесты на все use-case'ы и на критичные парсеры/форматтеры.

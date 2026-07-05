@@ -1,0 +1,86 @@
+<resources>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_finish">Finish</string>
+    <string name="onboarding_get_started">Get started</string>
+
+    <string name="onboarding_welcome_title">A voice agent for Android</string>
+    <string name="onboarding_welcome_title_new">Speak freely. Control confidently.</string>
+    <string name="onboarding_welcome_subtitle">Control any app by voice. Fully offline and private.</string>
+    <string name="onboarding_phrase_open_youtube">Open YouTube</string>
+    <string name="onboarding_phrase_go_back">Go back</string>
+    <string name="onboarding_phrase_scroll_down">Scroll down</string>
+    <string name="onboarding_feature_speak_title">Speak naturally</string>
+    <string name="onboarding_feature_speak_desc">No rigid commands. Just say what you need.</string>
+    <string name="onboarding_feature_act_title">Acts for you</string>
+    <string name="onboarding_feature_act_desc">Finds buttons and performs actions in apps.</string>
+    <string name="onboarding_feature_offline_title">Works offline</string>
+    <string name="onboarding_feature_offline_desc">Your voice stays on your device.</string>
+    <string name="onboarding_feature_independence_title">More independence</string>
+    <string name="onboarding_feature_independence_desc">Keep control of your phone with voice.</string>
+
+    <string name="onboarding_language_title">Choose language</string>
+    <string name="onboarding_language_subtitle">Used for voice recognition, prompts, and UI.</string>
+    <string name="onboarding_language_ru">Russian</string>
+    <string name="onboarding_language_ru_code">RUS</string>
+    <string name="onboarding_language_en">English</string>
+    <string name="onboarding_language_en_code">ENG</string>
+
+    <string name="onboarding_permissions_title">Permissions needed</string>
+    <string name="onboarding_permissions_subtitle">To hear you and show status.</string>
+    <string name="onboarding_mic_title">Microphone</string>
+    <string name="onboarding_mic_supporting">Voice recognition</string>
+    <string name="onboarding_notif_title">Notifications</string>
+    <string name="onboarding_notif_supporting">Show service status</string>
+    <string name="onboarding_granted">Granted</string>
+    <string name="onboarding_request">Request</string>
+    <string name="onboarding_permission_hint">You can change this later in system settings.</string>
+
+    <string name="onboarding_accessibility_title">Enable Accessibility</string>
+    <string name="onboarding_accessibility_subtitle">The agent controls apps via the system Accessibility service, like TalkBack. Without it, it can\'t tap buttons for you.</string>
+    <string name="onboarding_accessibility_disabled_title">Currently disabled</string>
+    <string name="onboarding_accessibility_disabled_description">Tap below, find VoiceAgent in the list, and turn it on.</string>
+    <string name="onboarding_accessibility_instruction_1">Open Accessibility settings</string>
+    <string name="onboarding_accessibility_instruction_2">Find VoiceAgent in the list of installed services</string>
+    <string name="onboarding_accessibility_instruction_3">Enable the toggle and confirm</string>
+    <string name="onboarding_accessibility_enabled_title">Accessibility enabled</string>
+    <string name="onboarding_accessibility_enabled_subtitle">All set, let\'s move on.</string>
+    <string name="onboarding_open_settings">Open settings</string>
+
+    <string name="onboarding_models_title">Download models</string>
+    <string name="onboarding_models_subtitle">FunctionGemma for quick commands, Gemma 4 for complex ones. Download at least one model to continue.</string>
+    <string name="onboarding_model_size_mb">%1$d MB</string>
+    <string name="onboarding_download">Download</string>
+    <string name="onboarding_cancel">Cancel</string>
+    <string name="onboarding_ready">Ready</string>
+    <string name="onboarding_retry">Retry</string>
+    <string name="onboarding_progress_percent">%1$d%%</string>
+
+    <string name="onboarding_try_title">Try it now</string>
+    <string name="onboarding_try_subtitle">Say the phrase below. VoiceAgent will recognize it, plan an action, and open the Clock app.</string>
+    <string name="onboarding_try_quote">\"Open Clock\"</string>
+    <string name="onboarding_try_tap">Tap to run</string>
+    <string name="onboarding_try_speak_hint">Tap the card and say this phrase</string>
+    <string name="onboarding_run_text_fallback">Run sample as text</string>
+    <string name="onboarding_skip_test">Skip test</string>
+    <string name="onboarding_listening">Listening...</string>
+    <string name="onboarding_planning">Creating plan...</string>
+    <string name="onboarding_executing">Executing...</string>
+    <string name="onboarding_heard_partial">Hearing</string>
+    <string name="onboarding_heard_final">Recognized</string>
+    <string name="onboarding_running">Running...</string>
+    <string name="onboarding_success_title">It worked!</string>
+    <string name="onboarding_success_description">The Clock app should have opened. If it did, you\'re all set.</string>
+    <string name="onboarding_failed_title">Didn\'t work</string>
+    <string name="onboarding_try_again">Try again</string>
+    <string name="onboarding_no_models_title">No models loaded</string>
+    <string name="onboarding_no_models_description">Go back and download at least FunctionGemma.</string>
+    <string name="onboarding_no_mic_title">Microphone is unavailable</string>
+    <string name="onboarding_no_mic_description">Allow microphone access to try voice input, or run the sample command as text.</string>
+    <string name="onboarding_no_accessibility_title">Accessibility disabled</string>
+    <string name="onboarding_no_accessibility_description">Go back and enable Accessibility for VoiceAgent.</string>
+    <string name="onboarding_go_back">Go back</string>
+    <string name="onboarding_try_command_ru">Открой часы</string>
+    <string name="onboarding_try_command_en">Open Clock</string>
+</resources>

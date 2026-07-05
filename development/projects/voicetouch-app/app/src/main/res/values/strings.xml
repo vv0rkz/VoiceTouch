@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">VoiceAgent</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_playground">Playground</string>
+    <string name="nav_settings">Settings</string>
+    <string name="service_state_idle">Idle</string>
+    <string name="service_state_listening">Listening</string>
+    <string name="service_state_processing">Processing</string>
+    <string name="service_state_executing">Executing</string>
+    <string name="service_state_error">Error</string>
+    <string name="routing_mode_simple">Simple</string>
+    <string name="routing_mode_agentic">Agentic</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_playground">Playground</string>
+    <string name="tab_settings">Settings</string>
+    <string name="service_stop_action">Stop</string>
+    <string name="accessibility_disabled_banner">Accessibility is disabled.</string>
+    <string name="accessibility_enable_button">Enable accessibility</string>
+    <string name="accessibility_service_label">VoiceAgent Accessibility Control</string>
+    <string name="accessibility_service_summary">Lets VoiceAgent read on-screen elements and perform requested taps, typing, and navigation for voice commands.</string>
+    <string name="accessibility_service_description">VoiceAgent uses Accessibility to identify visible UI elements, understand your current app screen, and execute only the actions you explicitly request by voice, such as tapping a button, entering text, scrolling, or going back/home. This data stays on-device and is used solely to operate the assistant features.</string>
+</resources>

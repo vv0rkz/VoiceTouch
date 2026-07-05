@@ -1,0 +1,30 @@
+<resources>
+    <string name="playground_title">Playground</string>
+    <string name="playground_placeholder">Say or type a command</string>
+    <string name="playground_mic_cd">Microphone</string>
+    <string name="playground_execute">Execute</string>
+    <string name="playground_result_title">Result</string>
+    <string name="playground_clear">Clear</string>
+    <string name="playground_command_label">Command</string>
+    <string name="playground_mode_format">%1$s mode</string>
+    <string name="playground_plan_title">Plan</string>
+    <string name="playground_steps_count">%1$d steps</string>
+    <string name="playground_done_title">Done</string>
+    <string name="playground_done_desc">Execution completed successfully.</string>
+    <string name="playground_aborted_title">Aborted</string>
+    <string name="playground_error_title">Execution error</string>
+    <string name="playground_failed_title">Failed</string>
+    <string name="playground_empty_hint">Your first log will appear here</string>
+    <string name="playground_empty_icon_cd">Playground tips</string>
+    <string name="playground_suggestion_open_youtube">Open YouTube</string>
+    <string name="playground_suggestion_back">Go back</string>
+    <string name="playground_suggestion_scroll_down">Scroll down</string>
+    <string name="playground_interactive_title">Interactive test area</string>
+    <string name="playground_interactive_hint">Use voice commands to tap buttons, toggle switches, and scroll this screen.</string>
+    <string name="playground_interactive_service_hint">Turn on the assistant service, then hold the orb and control this screen by voice.</string>
+    <string name="playground_wifi">Wi-Fi</string>
+    <string name="playground_bluetooth">Bluetooth</string>
+    <string name="playground_add_notification">Add notification</string>
+    <string name="playground_clear_notification">Clear notification</string>
+    <string name="playground_notification_count">Notifications: %1$d</string>
+</resources>

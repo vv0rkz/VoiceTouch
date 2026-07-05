@@ -1,0 +1,457 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "enable_cursor",
+      "description": "Enable visual cursor mode for relative gesture control.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "return": {
+        "type": "string"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "disable_cursor",
+      "description": "Disable visual cursor mode and return to normal tool mode.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "return": {
+        "type": "string"
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "tap_element",
+      "description": "Tap a visible element by numeric id from the latest screen snapshot.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "description": "snapshot element id" },
+          "double": { "type": "boolean", "description": "double tap instead of single tap" },
+          "long": { "type": "boolean", "description": "long press instead of single tap" }
+        },
+        "required": ["id"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "input_text",
+      "description": "Type text into an editable element by id.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "description": "snapshot element id" },
+          "text": { "type": "string", "description": "text to type" },
+          "replace": { "type": "boolean", "description": "replace existing text first" }
+        },
+        "required": ["id", "text"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "scroll_element",
+      "description": "Scroll a scrollable element by id.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "description": "snapshot element id" },
+          "direction": { "type": "string", "enum": ["up", "down", "left", "right"], "description": "scroll direction" },
+          "amount": { "type": "string", "enum": ["small", "page", "to_end"], "description": "scroll amount" }
+        },
+        "required": ["id", "direction"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "scroll_screen",
+      "description": "Scroll the current screen container.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "direction": { "type": "string", "enum": ["up", "down", "left", "right"], "description": "scroll direction" },
+          "amount": { "type": "string", "enum": ["small", "page", "to_end"], "description": "scroll amount" }
+        },
+        "required": ["direction"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "select_in_element",
+      "description": "Select a value from a dropdown/list element by id.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "integer", "description": "snapshot element id" },
+          "value": { "type": "string", "description": "value to select" }
+        },
+        "required": ["id", "value"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "tap_by_text",
+      "description": "Fallback tap by visible text when id targeting is unavailable.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "target text" },
+          "partial": { "type": "boolean", "description": "allow partial text match" }
+        },
+        "required": ["text"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "type_focused",
+      "description": "Fallback typing into currently focused input field.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "text": { "type": "string", "description": "text to type" },
+          "replace": { "type": "boolean", "description": "replace existing text first" }
+        },
+        "required": ["text"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "open_app",
+      "description": "Open an app by user-visible name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string", "description": "application name" }
+        },
+        "required": ["name"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "go",
+      "description": "Perform system navigation action.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "target": { "type": "string", "enum": ["home", "back", "recents", "notifications", "quick_settings", "split_screen"], "description": "navigation target" }
+        },
+        "required": ["target"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "key",
+      "description": "Dispatch key action by keycode name.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "keycode": { "type": "string", "description": "android keycode identifier" }
+        },
+        "required": ["keycode"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "take_screenshot",
+      "description": "Take a screenshot.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "area": { "type": "string", "enum": ["full", "region"], "description": "screenshot area type" }
+        }
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "toggle_setting",
+      "description": "Toggle or set system setting.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "feature": { "type": "string", "enum": ["flashlight", "wifi", "bluetooth", "dnd", "airplane", "rotation", "hotspot"], "description": "system feature" },
+          "state": { "type": "string", "enum": ["on", "off", "toggle"], "description": "desired state" }
+        },
+        "required": ["feature"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "media_control",
+      "description": "Control media playback.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string", "enum": ["play", "pause", "next", "prev", "seek_forward", "seek_back"], "description": "media action" }
+        },
+        "required": ["action"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_volume",
+      "description": "Adjust volume by action or exact level.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string", "enum": ["up", "down", "mute", "unmute", "set"], "description": "volume action" },
+          "level": { "type": "integer", "description": "volume level 0..100 when action=set" }
+        },
+        "required": ["action"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "set_brightness",
+      "description": "Adjust screen brightness by action or exact level.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "action": { "type": "string", "enum": ["up", "down", "set"], "description": "brightness action" },
+          "level": { "type": "integer", "description": "brightness level 0..100 when action=set" }
+        },
+        "required": ["action"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "clarify",
+      "description": "Ask user a clarifying follow-up question.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "question": { "type": "string", "description": "clarifying question text" }
+        },
+        "required": ["question"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "not_found",
+      "description": "Explain that the target/action was not found.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "reason": { "type": "string", "description": "short reason" }
+        },
+        "required": ["reason"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "wait",
+      "description": "Wait before next action.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "reason": { "type": "string", "description": "why wait is needed" },
+          "max_seconds": { "type": "integer", "description": "seconds to wait" }
+        },
+        "required": ["reason"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "stop",
+      "description": "Stop current execution flow.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_move",
+      "description": "Move cursor relatively by direction and distance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "direction": { "type": "string", "enum": ["up", "down", "left", "right", "up_left", "up_right", "down_left", "down_right"], "description": "cursor move direction" },
+          "distance": { "type": "string", "enum": ["tiny", "small", "medium", "large", "to_edge"], "description": "move distance bucket" }
+        },
+        "required": ["direction", "distance"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_move_to_region",
+      "description": "Move cursor to predefined screen region.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "region": { "type": "string", "enum": ["top_left", "top", "top_right", "left", "center", "right", "bottom_left", "bottom", "bottom_right"], "description": "target region" }
+        },
+        "required": ["region"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_tap",
+      "description": "Single tap at current cursor position.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_double_tap",
+      "description": "Double tap at current cursor position.",
+      "parameters": {
+        "type": "object",
+        "properties": {}
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_long_press",
+      "description": "Long press at cursor position.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "duration_ms": { "type": "integer", "description": "press duration in milliseconds, 100..5000" }
+        }
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_drag",
+      "description": "Drag from current cursor position by direction and distance.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "direction": { "type": "string", "enum": ["up", "down", "left", "right", "up_left", "up_right", "down_left", "down_right"], "description": "drag direction" },
+          "distance": { "type": "string", "enum": ["tiny", "small", "medium", "large", "to_edge"], "description": "drag distance bucket" }
+        },
+        "required": ["direction", "distance"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_scroll",
+      "description": "Scroll underlying content from cursor anchor.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "direction": { "type": "string", "enum": ["up", "down", "left", "right", "up_left", "up_right", "down_left", "down_right"], "description": "scroll direction intent" },
+          "amount": { "type": "string", "enum": ["small", "page", "to_end"], "description": "scroll amount bucket" }
+        },
+        "required": ["direction", "amount"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_zoom",
+      "description": "Pinch/spread zoom around cursor center.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "factor": { "type": "string", "enum": ["in", "out"], "description": "zoom direction, in=spread, out=pinch" },
+          "intensity": { "type": "string", "enum": ["small", "medium", "large"], "description": "zoom strength bucket" }
+        },
+        "required": ["factor", "intensity"]
+      },
+      "return": { "type": "string" }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "cursor_speed",
+      "description": "Set cursor movement speed multiplier.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "speed": { "type": "string", "enum": ["slow", "normal", "fast"], "description": "cursor speed profile" }
+        },
+        "required": ["speed"]
+      },
+      "return": { "type": "string" }
+    }
+  }
+]

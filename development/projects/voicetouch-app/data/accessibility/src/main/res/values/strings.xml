@@ -1,0 +1,4 @@
+<resources>
+    <string name="accessibility_service_summary">Lets VoiceAgent read on-screen elements and perform requested taps, typing, and navigation for voice commands.</string>
+    <string name="accessibility_service_description">VoiceAgent uses Accessibility to identify visible UI elements, understand your current app screen, and execute only the actions you explicitly request by voice, such as tapping a button, entering text, scrolling, or going back/home. This data stays on-device and is used solely to operate the assistant features.</string>
+</resources>

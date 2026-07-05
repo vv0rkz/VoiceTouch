@@ -1,0 +1,30 @@
+<resources>
+    <string name="playground_title">Песочница</string>
+    <string name="playground_placeholder">Напиши команду...</string>
+    <string name="playground_mic_cd">Микрофон</string>
+    <string name="playground_execute">Выполнить</string>
+    <string name="playground_result_title">Результат</string>
+    <string name="playground_clear">Очистить</string>
+    <string name="playground_command_label">Команда</string>
+    <string name="playground_mode_format">Режим %1$s</string>
+    <string name="playground_plan_title">План</string>
+    <string name="playground_steps_count">%1$d шагов</string>
+    <string name="playground_done_title">Готово</string>
+    <string name="playground_done_desc">Выполнение успешно завершено.</string>
+    <string name="playground_aborted_title">Прервано</string>
+    <string name="playground_error_title">Ошибка выполнения</string>
+    <string name="playground_failed_title">Не удалось</string>
+    <string name="playground_empty_hint">Твой первый лог появится здесь</string>
+    <string name="playground_empty_icon_cd">Подсказки песочницы</string>
+    <string name="playground_suggestion_open_youtube">Открой YouTube</string>
+    <string name="playground_suggestion_back">Нажми назад</string>
+    <string name="playground_suggestion_scroll_down">Прокрути вниз</string>
+    <string name="playground_interactive_title">Интерактивная тест-зона</string>
+    <string name="playground_interactive_hint">Пробуй голосом нажимать кнопки, переключать тумблеры и скроллить экран.</string>
+    <string name="playground_interactive_service_hint">Включи сервис ассистента, затем удерживай orb и управляй этим экраном голосом.</string>
+    <string name="playground_wifi">Wi-Fi</string>
+    <string name="playground_bluetooth">Bluetooth</string>
+    <string name="playground_add_notification">Добавить уведомление</string>
+    <string name="playground_clear_notification">Убрать уведомление</string>
+    <string name="playground_notification_count">Уведомлений: %1$d</string>
+</resources>

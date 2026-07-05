@@ -1,0 +1,11 @@
+﻿.gradle/
+build/
+**/build/
+.idea/
+local.properties
+
+# --- Large binaries (kept out of git; see README "Большие файлы вне git") ---
+# On-device ASR model weights (~99 MB) — re-fetch, tokens.txt/.gitkeep stay tracked
+app/src/main/assets/models/**/*.onnx
+# Prebuilt sherpa-onnx native libs (~54 MB each) — re-fetch
+libs/*.aar

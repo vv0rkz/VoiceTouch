@@ -1,0 +1,12 @@
+<resources>
+    <string name="service_state_idle">Idle</string>
+    <string name="service_state_listening">Listening</string>
+    <string name="service_state_processing">Processing</string>
+    <string name="service_state_executing">Executing</string>
+    <string name="service_state_error">Error</string>
+    <string name="routing_fast">Fast</string>
+    <string name="routing_agentic">Agentic</string>
+    <string name="cd_back">Back</string>
+    <string name="lang_ru">Russian</string>
+    <string name="lang_en">English</string>
+</resources>

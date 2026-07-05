@@ -1,0 +1,15 @@
+enable_cursor|
+disable_cursor|
+cursor_move|direction:Enum:true:[up,down,left,right,up_left,up_right,down_left,down_right],distance:Enum:true:[tiny,small,medium,large,to_edge]
+cursor_move_to_region|region:Enum:true:[top_left,top,top_right,left,center,right,bottom_left,bottom,bottom_right]
+cursor_tap|
+cursor_double_tap|
+cursor_long_press|duration_ms:Int:false:-
+cursor_drag|direction:Enum:true:[up,down,left,right,up_left,up_right,down_left,down_right],distance:Enum:true:[tiny,small,medium,large,to_edge]
+cursor_scroll|direction:Enum:true:[up,down,left,right,up_left,up_right,down_left,down_right],amount:Enum:true:[small,page,to_end]
+cursor_zoom|factor:Enum:true:[in,out],intensity:Enum:true:[small,medium,large]
+cursor_speed|speed:Enum:true:[slow,normal,fast]
+clarify|question:String:true:-
+not_found|reason:String:true:-
+wait|reason:String:true:-,max_seconds:Int:false:-
+stop|
