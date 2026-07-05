@@ -1,6 +1,6 @@
 # VoiceTouch — план аналитики (и связь с монетизацией)
 
-> Закрывает критерий диплома «продуктовые метрики + управление + PMF» + урок no-code-курса «Аналитика MVP». Связь: метрики [VOICETOUCH-SPEC.md](VOICETOUCH-SPEC.md) §10 · критерии [diploma-criteria.md](../../../../research/product/diploma-criteria.md) · экономика [unit-economics.md](../../../../research/product/unit-economics.md).
+> Закрывает критерий диплома «продуктовые метрики + управление + PMF» + урок no-code-курса «Аналитика MVP». Связь: метрики [VOICETOUCH-SPEC.md](VOICETOUCH-SPEC.md) §10 · критерии [diploma-criteria.md](../../research/product/diploma-criteria.md) · экономика [unit-economics.md](../../research/product/unit-economics.md).
 
 ## 0. Главная мысль
 
@@ -52,7 +52,7 @@
 1. **Есть ли привычка (нужна ли подписка)?** → `command_issued`/неделя. Редкое использование → подписка не сходится (валидный вывод).
 2. **Где теряем деньги?** → `first_month_churn` (риск ~43%) → усилить онбординг/«первую победу»/напоминания.
 3. **Кто платит?** → `family_purchase` (дети за родителя, Job 6) vs сам пользователь → сегментировать оффер лендинга («для мамы» vs «для себя»).
-4. **Цифры для CAC/LTV** → вся воронка `install → … → subscribed` + `renewed/churned` → вход в [unit-economics.md](../../../../research/product/unit-economics.md).
+4. **Цифры для CAC/LTV** → вся воронка `install → … → subscribed` + `renewed/churned` → вход в [unit-economics.md](../../research/product/unit-economics.md).
 
 ## 5. Минимальный план внедрения (по релизам)
 
@@ -64,4 +64,4 @@
 
 ## 6. Что закрыто
 
-✅ где аналитика (лендинг/Clarity + app/Firebase+RevenueCat) · ✅ событийная модель AARRR (privacy-min) · ✅ как считается в метрики и PMF · ✅ связь с монетизацией и юнит-экономикой. Целевые значения метрик и трекинг по месяцам — лист «Метрики проверки» в [fin_model.xlsx](../../../../assets/VOICE_TOUCH/fin_model.xlsx).
+✅ где аналитика (лендинг/Clarity + app/Firebase+RevenueCat) · ✅ событийная модель AARRR (privacy-min) · ✅ как считается в метрики и PMF · ✅ связь с монетизацией и юнит-экономикой. Целевые значения метрик и трекинг по месяцам — лист «Метрики проверки» в [fin_model.xlsx](../../assets/VOICE_TOUCH/fin_model.xlsx).

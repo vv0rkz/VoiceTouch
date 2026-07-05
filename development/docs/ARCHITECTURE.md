@@ -1,6 +1,6 @@
 # VoiceTouch — тех-граф (on-device), рейтинг стека и совместимость
 
-> Архитектурный слой к продукту. Спека: [VOICETOUCH-SPEC.md](VOICETOUCH-SPEC.md) · стек: [constraints.md](../../../../research/product/constraints.md) · продукт: [voicetouch.md](../../../../research/product/voicetouch.md).
+> Архитектурный слой к продукту. Спека: [VOICETOUCH-SPEC.md](VOICETOUCH-SPEC.md) · стек: [constraints.md](../../research/product/constraints.md) · продукт: [voicetouch.md](../../research/product/voicetouch.md).
 > Закрывает раздел диплома «архитектура / обоснование технологий». Ключевая ставка: **весь конвейер работает на устройстве, без сервера**.
 
 ## 1. Поток (request path) — всё на устройстве
@@ -65,7 +65,7 @@
 | **Локальное хранилище (Room/DataStore)** | 5 | 1 | ✅ настройки/undo/согласие; без облака |
 
 **Три решения, которые фиксирует этот документ:**
-1. **Никакого бэкенда** — весь inference on-device. Это и УТП (офлайн/приватность), и нулевой var-cost на инференс ([unit-economics.md](../../../../research/product/unit-economics.md)), и снятие «санкционного» риска облачного LLM в РФ.
+1. **Никакого бэкенда** — весь inference on-device. Это и УТП (офлайн/приватность), и нулевой var-cost на инференс ([unit-economics.md](../../research/product/unit-economics.md)), и снятие «санкционного» риска облачного LLM в РФ.
 2. **Модель не действует напрямую** — только function-calling → Guardrails → Accessibility Service. Один слой закрывает и надёжность, и безопасность.
 3. **Выбор модели под железо** — FunctionGemma на бюджетных, Gemma 3n на мощных (латентность vs качество).
 

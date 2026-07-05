@@ -1,6 +1,6 @@
 # Constraints / стек — VoiceTouch
 
-> Стек и форм-фактор продукта. Продукт → [voicetouch.md](voicetouch.md). Архитектурный разбор потока и рейтинг — [ARCHITECTURE.md](../../development/projects/product/docs/ARCHITECTURE.md). Источник тех-решений — [02_user_stories.xlsx](../../assets/VOICE_TOUCH/02_user_stories.xlsx) (реализация по US) + продуктовый документ.
+> Стек и форм-фактор продукта. Продукт → [voicetouch.md](voicetouch.md). Архитектурный разбор потока и рейтинг — [ARCHITECTURE.md](../../development/docs/ARCHITECTURE.md). Источник тех-решений — [02_user_stories.xlsx](../../assets/VOICE_TOUCH/02_user_stories.xlsx) (реализация по US) + продуктовый документ.
 
 ## Рамка: продукт RU-нативный (стек снова RU-релевантен)
 

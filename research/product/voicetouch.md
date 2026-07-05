@@ -74,4 +74,4 @@
 
 ## Следующий шаг
 
-Полная спека (user stories / features / releases / guardrails) → [VOICETOUCH-SPEC.md](../../development/projects/product/docs/VOICETOUCH-SPEC.md). Рынок и конкуренты → [market.md](market.md). Экономика → [unit-economics.md](unit-economics.md). Стек → [constraints.md](constraints.md). Валидация (9 гипотез, custdev) → [custdev-log.md](../../development/notes/custdev-log.md). Статус: R0 (discovery) и R1 (on-device прототип) — done; «остановились на лендингах» → следующий шаг — трафик на лендинг + замер WTP → пилот.
+Полная спека (user stories / features / releases / guardrails) → [VOICETOUCH-SPEC.md](../../development/docs/VOICETOUCH-SPEC.md). Рынок и конкуренты → [market.md](market.md). Экономика → [unit-economics.md](unit-economics.md). Стек → [constraints.md](constraints.md). Валидация (9 гипотез, custdev) → [custdev-log.md](../../development/notes/custdev-log.md). Статус: R0 (discovery) и R1 (on-device прототип) — done; «остановились на лендингах» → следующий шаг — трафик на лендинг + замер WTP → пилот.

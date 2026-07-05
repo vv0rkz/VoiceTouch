@@ -18,9 +18,9 @@ NO_NAME_PROJECT/               ← корень проекта
 ├── research/                  ← диплом-исследование (только VoiceTouch)
 │   └── product/    (voicetouch · market · unit-economics · constraints · diploma-criteria · course-requirements)
 ├── development/               ← продукт
-│   ├── projects/product/docs/   (VOICETOUCH-SPEC · ARCHITECTURE · ANALYTICS-PLAN)
-│   ├── projects/validation/voicetouch/   (лендинг — тест WTP)
-│   └── notes/custdev-log.md
+│   ├── docs/       (VOICETOUCH-SPEC · ARCHITECTURE · ANALYTICS-PLAN)
+│   ├── notes/      (custdev-log)
+│   └── projects/   (voicetouch-app/ = Android-код · landing/ = лендинг)
 ├── archive/                   ← ВСЁ прежнее как история: reins/ (продукт) · discovery/ · attempts/ · _method/ (поиск ниши)
 └── assets/
     ├── VOICE_TOUCH/           ← входы VoiceTouch (продуктовый документ, JTBD, гипотезы, xlsx-модели, лендинг)
@@ -31,10 +31,10 @@ NO_NAME_PROJECT/               ← корень проекта
 
 - [research/product/voicetouch.md](research/product/voicetouch.md) — продукт + moat-гипотеза + команда + риски
 - [research/product/market.md](research/product/market.md) — рынок (TAM/SAM/SOM) + конкуренты (матрица) + УТП
-- [development/projects/product/docs/VOICETOUCH-SPEC.md](development/projects/product/docs/VOICETOUCH-SPEC.md) — спека (30 user stories / features / releases / guardrails)
-- [development/projects/product/docs/ARCHITECTURE.md](development/projects/product/docs/ARCHITECTURE.md) — on-device тех-граф + стек
+- [development/docs/VOICETOUCH-SPEC.md](development/docs/VOICETOUCH-SPEC.md) — спека (30 user stories / features / releases / guardrails)
+- [development/docs/ARCHITECTURE.md](development/docs/ARCHITECTURE.md) — on-device тех-граф + стек
 - [research/product/unit-economics.md](research/product/unit-economics.md) — экономика (trial→подписка, LTV/CAC, честный вывод)
-- [development/projects/product/docs/ANALYTICS-PLAN.md](development/projects/product/docs/ANALYTICS-PLAN.md) — метрики / воронка / PMF
+- [development/docs/ANALYTICS-PLAN.md](development/docs/ANALYTICS-PLAN.md) — метрики / воронка / PMF
 - [development/notes/custdev-log.md](development/notes/custdev-log.md) — custdev (9 гипотез, интервью с ОВЗ)
 
 ## 📋 Мастер-чеклист (что сделано / надо)
@@ -46,15 +46,15 @@ NO_NAME_PROJECT/               ← корень проекта
 - ✅ JTBD + сегменты + приоритизация → [assets/VOICE_TOUCH](assets/VOICE_TOUCH)
 - ✅ Рынок + конкуренты (матрица 5 осей + ReviewInsight 3300+ отзывов) + УТП → [market.md](research/product/market.md)
 - ✅ Ресёрч спроса (Вордстат/Trends/SEMRush): поиск не канал, канал = ОВЗ-сообщества → [market.md](research/product/market.md) §3
-- ✅ Требования (30 user stories / features / releases) → [VOICETOUCH-SPEC.md](development/projects/product/docs/VOICETOUCH-SPEC.md)
+- ✅ Требования (30 user stories / features / releases) → [VOICETOUCH-SPEC.md](development/docs/VOICETOUCH-SPEC.md)
 - ✅ Юнит-экономика (trial→подписка, 3 сценария, LTV/CAC ≈3,6) → [unit-economics.md](research/product/unit-economics.md)
-- ✅ Стек + архитектура (on-device, без сервера) → [constraints.md](research/product/constraints.md) · [ARCHITECTURE.md](development/projects/product/docs/ARCHITECTURE.md)
-- ✅ План аналитики (воронка / retention / PMF) → [ANALYTICS-PLAN.md](development/projects/product/docs/ANALYTICS-PLAN.md)
+- ✅ Стек + архитектура (on-device, без сервера) → [constraints.md](research/product/constraints.md) · [ARCHITECTURE.md](development/docs/ARCHITECTURE.md)
+- ✅ План аналитики (воронка / retention / PMF) → [ANALYTICS-PLAN.md](development/docs/ANALYTICS-PLAN.md)
 
 **Фаза B — Валидация** 🟡 _(текущее — «остановились на лендингах»)_
-- ✅ Custdev проблемы: 5–6 интервью, H1–H4/H6 подтверждены → [custdev-log.md](development/notes/custdev-log.md)
-- 🟡 Добор custdev до N=8–12 (частота боли, офлайн/приватность)
-- 🟡 **Лендинг сверстан** → нужен **трафик из ОВЗ-сообществ + замер WTP (H8)** → [validation/voicetouch/](development/projects/validation/voicetouch/)
+- 🟡 Custdev проблемы: 4 реальных интервью (CustDev_2) — сильный сигнал H1/H3/H6 → [custdev-log.md](development/notes/custdev-log.md)
+- 🟡 Добор custdev до N=8–12 (H4 фраза-vs-команды — не проверена, офлайн/приватность, каналы)
+- 🟡 **Лендинг сверстан** → нужен **трафик из ОВЗ-сообществ + замер WTP (H8)** → [landing/voicetouch/](development/projects/landing/voicetouch/)
 
 **Фаза C — Прототип** 🟡
 - ✅ R0 (discovery) · ✅ R1 (on-device прототип: голос → действие, песочница)

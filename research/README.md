@@ -32,5 +32,5 @@ research/
 ## Статус
 
 - ✅ **Продукт выбран и исследован:** [VoiceTouch](product/voicetouch.md) · рынок + конкуренты + экономика посчитаны.
-- ✅ **Custdev проведён** (5–6 интервью, H1–H4/H6 подтв.) → [../development/notes/custdev-log.md](../development/notes/custdev-log.md).
+- 🟡 **Custdev проведён** (4 реальных интервью, сигнал H1/H3/H6; добор до N=8–12) → [../development/notes/custdev-log.md](../development/notes/custdev-log.md).
 - ⬜ **Дальше:** трафик на лендинг → WTP → пилот → метрики → PMF. Продукт/сборка: [../development/README.md](../development/README.md) · карта: [../README.md](../README.md).

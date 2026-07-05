@@ -40,6 +40,6 @@ python presentations/create_presentation_v2.py
 
 ## Лендинг
 
-Живая версия: https://product-landing-page--vaxa9933.replit.app/
+⚠️ Прежняя живая версия на Replit **отключена**. Рабочий лендинг переехал в репозиторий: [development/projects/landing/voicetouch/](../../development/projects/landing/voicetouch/) (статический `index.html`, деплой на GitHub Pages).
 
-Офлайн-снэпшот: откройте `landing/VoiceTouch Landing.html` в браузере.
+Файлы в `landing/` здесь — оригинальный дизайн-снэпшот (браузерный «Save As») для референса; как есть не хостится (нет JS-бандла, часть секций скрыта анимацией).

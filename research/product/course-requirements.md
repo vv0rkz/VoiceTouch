@@ -20,13 +20,13 @@
 |---|---|---|
 | 1 | Описать проблему / ЦА / ценность MVP | ✅ [voicetouch.md](voicetouch.md) + спека §1–2 |
 | 2 | От ИИ: аудитория, JTBD, функции, user flow, MVP scope | ✅ 6 JTBD + 30 user stories |
-| 3 | Лендинг (заголовок, CTA, форма, «как работает») | ✅ сверстан → [validation/voicetouch/](../../development/projects/validation/voicetouch/) |
-| 4 | Декомпозиция: Действия × Данные × Пользователи; архитектура | ✅ [ARCHITECTURE.md](../../development/projects/product/docs/ARCHITECTURE.md) (on-device поток) |
+| 3 | Лендинг (заголовок, CTA, форма, «как работает») | ✅ сверстан → [landing/voicetouch/](../../development/projects/landing/voicetouch/) |
+| 4 | Декомпозиция: Действия × Данные × Пользователи; архитектура | ✅ [ARCHITECTURE.md](../../development/docs/ARCHITECTURE.md) (on-device поток) |
 | 5 | Работа с AI-кодом + документировать | 🟡 при сборке R2 |
 | 6 | БД + роли | ✅ локальное хранилище (без облака — приватность) |
 | 7 | Auth flow / приватный доступ | ✅ онбординг разрешений (спец. возможности / overlay / микрофон) + согласие 152-ФЗ |
 | 8 | Публикация (деплой/хостинг/домен), объяснить выбор | ✅ **RuStore + Google Play** (dual-store, обоснование — санкции) |
-| **9** | **Аналитика MVP** | ✅ план → [ANALYTICS-PLAN.md](../../development/projects/product/docs/ANALYTICS-PLAN.md) (Firebase + Clarity) |
+| **9** | **Аналитика MVP** | ✅ план → [ANALYTICS-PLAN.md](../../development/docs/ANALYTICS-PLAN.md) (Firebase + Clarity) |
 | **10** | **Paywall + первая монетизация** | ✅ схема: 14-дн триал → hard paywall → подписка (RevenueCat), US-27–29 |
 | **11** | **Безопасность MVP** (секреты не на фронте, серверные проверки) | 🟢 наш **главный showcase — приватность by design**: on-device inference (данные не уходят), 152-ФЗ, подтверждение критичных действий, disclosure Accessibility |
 | 12 | Готовый MVP | ✅ R1 on-device прототип done |
@@ -60,9 +60,9 @@
 | Критерий | Артефакт | Курс |
 |---|---|---|
 | Требования (US/features/releases) | спека §4–6 (30 US) | — |
-| Архитектура / стек | [ARCHITECTURE.md](../../development/projects/product/docs/ARCHITECTURE.md) | no-code 4 |
+| Архитектура / стек | [ARCHITECTURE.md](../../development/docs/ARCHITECTURE.md) | no-code 4 |
 | Прототип MVP + безопасность | R1 + приватность by design | no-code 11–12 |
-| Метрики + PMF | [ANALYTICS-PLAN.md](../../development/projects/product/docs/ANALYTICS-PLAN.md) | no-code 9 |
+| Метрики + PMF | [ANALYTICS-PLAN.md](../../development/docs/ANALYTICS-PLAN.md) | no-code 9 |
 | Монетизация / paywall | триал→подписка (RevenueCat) | no-code 10 + unit-eco |
 | Рынок (TAM/SAM/SOM) + спрос | [market.md](market.md) + Вордстат/Trends | unit-eco лек.6 |
 | Детальная юнит-экономика | [unit-economics.md](unit-economics.md) | unit-eco весь |
